@@ -1,0 +1,1988 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<!--
+  ================================================================
+  MODERN PHYSIOTHERAPY CLINIC — Girish Park, Kolkata
+  One-page website · HTML5 + CSS3 + vanilla JS · single file
+
+  DESIGN SYSTEM (3 brand colours only)
+    Deep Pine  #1F4237  — primary ink, buttons, dark bands
+    Warm Clay  #BD5232  — single accent (CTA, sequence numerals)
+    Warm Bone  #F4EFE5  — paper ground
+  Neutrals (not brand colours): ink #2A2721, muted #6E695E, hairlines.
+  Type: Fraunces (display 400–500) + Manrope (body/UI).
+  Design approach: "unslop" by Damir Sokolovsky — github.com/heydamir/unslop
+  (CC BY 4.0, credit retained in footer).
+
+  OWNER NOTES — CONFIRM BEFORE LAUNCH
+  1. Hours: Google listing ~5:30–8:30 PM; Practo 6:00–9:00 PM (Mon–Sat).
+     Update the Contact section, FAQ and the JSON-LD openingHoursSpecification.
+  2. Consultation fee (Rs 400) is indicative, from public listings.
+  3. Confirm which of the 10 listed service categories are currently offered.
+  4. Appointment form is front-end only; connect a real backend before relying
+     on it. The confirmation message honestly asks patients to call to confirm.
+  5. Gallery uses licensed stock photography of physiotherapy care and clinical
+     environments (see IMAGE LICENCES below). To publish pictures of THIS
+     clinic, replace each <img> in the gallery with authorised originals and
+     update the alt text and captions. Stock images are never labelled as the
+     clinic's own photos.
+  6. Replace the canonical URL placeholder; publish robots.txt / sitemap.xml
+     (templates at the end of this file).
+  7. WhatsApp button intentionally omitted — the listed number is not verified
+     as WhatsApp-enabled.
+
+  BUSINESS SOURCES
+  Google Business listing (address, coordinates, category, phone) ·
+  Practo clinic + practitioner profiles (services, timings, fee, qualification) ·
+  SecondMedic practitioner profile · practitioner's public website
+
+  IMAGE LICENCES — all Pexels Free Licence (commercial use, no attribution
+  required; credit kept for record). Hotlinked via images.pexels.com.
+  20860579 hero · 5793653 about · 20860587 practitioner context ·
+  6648566, 7579820, 20860586, 20860582, 33786, 7427582, 5793950, 5793796,
+  20860580, 20860619 services · 33812025, 8459996, 3992806, 7579831,
+  7578800, 7296459, 2475878 gallery.
+  All photographs are representative treatment imagery, NOT photographs of
+  this clinic.
+  ================================================================
+-->
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Modern Physiotherapy Clinic | Physiotherapist in Girish Park, Kolkata</title>
+<meta name="description" content="Looking for physiotherapy in Girish Park, Kolkata? Discover Modern Physiotherapy Clinic, its physiotherapy services, location and appointment contact details.">
+<meta name="keywords" content="physiotherapy clinic in Girish Park, physiotherapist in Girish Park, physiotherapy clinic in Kolkata, physiotherapy near Girish Park Metro, physiotherapy treatment in Kolkata, orthopaedic physiotherapy Kolkata, respiratory physiotherapy Kolkata, sports injury rehabilitation Kolkata, neurological physiotherapy Kolkata, cardiopulmonary rehabilitation Kolkata">
+<link rel="canonical" href="https://www.your-domain.com/">
+<meta name="robots" content="index, follow">
+<meta name="theme-color" content="#1F4237">
+<meta name="geo.region" content="IN-WB">
+<meta name="geo.placename" content="Girish Park, Kolkata">
+<meta name="geo.position" content="22.5952074;88.3415898">
+<meta name="ICBM" content="22.5952074, 88.3415898">
+
+<meta property="og:type" content="website">
+<meta property="og:locale" content="en_IN">
+<meta property="og:site_name" content="Modern Physiotherapy Clinic">
+<meta property="og:title" content="Modern Physiotherapy Clinic | Physiotherapist in Girish Park, Kolkata">
+<meta property="og:description" content="Personalised physiotherapy and rehabilitation care in Girish Park, Kolkata, near Girish Park Metro Station. Call +91 90628 51505.">
+<meta property="og:url" content="https://www.your-domain.com/">
+<meta property="og:image" content="https://images.pexels.com/photos/20860579/pexels-photo-20860579.jpeg?auto=compress&cs=tinysrgb&w=1200">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Modern Physiotherapy Clinic | Physiotherapist in Girish Park, Kolkata">
+<meta name="twitter:description" content="Personalised physiotherapy and rehabilitation care in Girish Park, Kolkata, near Girish Park Metro Station.">
+<meta name="twitter:image" content="https://images.pexels.com/photos/20860579/pexels-photo-20860579.jpeg?auto=compress&cs=tinysrgb&w=1200">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="preconnect" href="https://images.pexels.com">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;1,9..144,400&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "MedicalClinic",
+  "name": "Modern Physiotherapy Clinic",
+  "description": "Physiotherapy and rehabilitation clinic in Girish Park, Kolkata, associated with physiotherapist Dr. Abhishek Kumar Sharma (BPTh/BPT).",
+  "url": "https://www.your-domain.com/",
+  "telephone": "+91-90628-51505",
+  "medicalSpecialty": "Physiotherapy",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "44A, Vivekananda Road, near Girish Park Metro Station, Girish Park",
+    "addressLocality": "Kolkata",
+    "addressRegion": "West Bengal",
+    "postalCode": "700006",
+    "addressCountry": "IN"
+  },
+  "geo": { "@type": "GeoCoordinates", "latitude": 22.5952074, "longitude": 88.3415898 },
+  "sameAs": ["https://www.practo.com/kolkata/clinic/modern-physiotherapy-clinic-1-girish-park"],
+  "openingHoursSpecification": [{
+    "@type": "OpeningHoursSpecification",
+    "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday"],
+    "opens": "17:30",
+    "closes": "20:30"
+  }]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    { "@type": "Question", "name": "Where is Modern Physiotherapy Clinic located?",
+      "acceptedAnswer": { "@type": "Answer", "text": "The clinic is located at 44A, Vivekananda Road, near Girish Park Metro Station, Girish Park, Kolkata, West Bengal 700006, India." } },
+    { "@type": "Question", "name": "How can I book an appointment?",
+      "acceptedAnswer": { "@type": "Answer", "text": "Call the clinic on +91 90628 51505 or send an appointment request through this website. The clinic will contact you to confirm availability; requests are not confirmed automatically." } },
+    { "@type": "Question", "name": "Who is the associated physiotherapist?",
+      "acceptedAnswer": { "@type": "Answer", "text": "Dr. Abhishek Kumar Sharma, Physiotherapist (BPTh/BPT), is the physiotherapist associated with Modern Physiotherapy Clinic." } },
+    { "@type": "Question", "name": "What are the clinic's opening hours?",
+      "acceptedAnswer": { "@type": "Answer", "text": "Publicly listed hours differ slightly: the Google business listing shows approximately 5:30 PM to 8:30 PM, while Practo lists 6:00 PM to 9:00 PM, Monday to Saturday. Please call the clinic to confirm before visiting." } },
+    { "@type": "Question", "name": "What is the consultation fee?",
+      "acceptedAnswer": { "@type": "Answer", "text": "A consultation fee of Rs 400 is listed on public appointment profiles. Please confirm the current fee with the clinic." } }
+  ]
+}
+</script>
+
+<style>
+/* ================= 1. Tokens & reset ================= */
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+:root {
+  /* the three brand colours */
+  --pine: #1F4237;
+  --pine-deep: #16332A;
+  --clay: #BD5232;
+  --clay-deep: #A34327;
+  --bone: #F4EFE5;
+
+  /* neutrals */
+  --paper: #FBF8F2;
+  --white: #FFFFFF;
+  --ink: #2A2721;
+  --muted: #6E695E;
+  --line: rgba(42, 39, 33, 0.14);
+  --line-soft: rgba(42, 39, 33, 0.08);
+
+  --shadow-sm: 0 1px 2px rgba(42, 39, 33, 0.06), 0 6px 16px -8px rgba(42, 39, 33, 0.12);
+  --shadow-md: 0 2px 4px rgba(42, 39, 33, 0.05), 0 20px 40px -20px rgba(42, 39, 33, 0.22);
+
+  --r-btn: 10px;
+  --r-img: 14px;
+  --r-card: 16px;
+
+  --font-display: "Fraunces", Georgia, serif;
+  --font-body: "Manrope", "Helvetica Neue", sans-serif;
+
+  --header-h: 72px;
+  --ease: cubic-bezier(0.22, 0.61, 0.36, 1);
+}
+
+html { scroll-behavior: smooth; -webkit-text-size-adjust: 100%; }
+
+body {
+  font-family: var(--font-body);
+  font-size: 1.0625rem;
+  line-height: 1.7;
+  color: var(--ink);
+  background: var(--bone);
+  overflow-x: hidden;
+  -webkit-font-smoothing: antialiased;
+}
+
+img { display: block; max-width: 100%; height: auto; }
+a { color: inherit; text-decoration: none; }
+button { font: inherit; color: inherit; background: none; border: 0; cursor: pointer; }
+ul { list-style: none; }
+
+h1, h2 {
+  font-family: var(--font-display);
+  font-weight: 500;
+  color: var(--pine);
+  line-height: 1.06;
+  letter-spacing: -0.01em;
+}
+h3, h4 {
+  font-family: var(--font-body);
+  font-weight: 600;
+  color: var(--pine);
+  line-height: 1.3;
+}
+
+.num { font-variant-numeric: tabular-nums; }
+
+:focus-visible {
+  outline: 2.5px solid var(--clay);
+  outline-offset: 3px;
+  border-radius: 4px;
+}
+
+.skip-link {
+  position: absolute; left: 16px; top: -56px;
+  background: var(--pine); color: var(--bone);
+  padding: 10px 18px; border-radius: 0 0 10px 10px;
+  z-index: 300; font-size: 0.9rem; transition: top 0.25s var(--ease);
+}
+.skip-link:focus { top: 0; }
+
+.container { width: min(1160px, calc(100% - 2.5rem)); margin-inline: auto; }
+.pad { padding-block: clamp(4rem, 8vw, 6.5rem); }
+section[id] { scroll-margin-top: calc(var(--header-h) + 16px); }
+
+/* ================= 2. Shared type & buttons ================= */
+.eyebrow {
+  display: inline-flex; align-items: center; gap: 10px;
+  font-size: 0.9375rem; font-weight: 500; color: var(--clay-deep);
+  margin-bottom: 16px;
+}
+.eyebrow::before {
+  content: ""; width: 7px; height: 7px; border-radius: 50%;
+  background: var(--clay); flex: none;
+}
+
+.section-head { max-width: 620px; margin-bottom: clamp(2.25rem, 5vw, 3.5rem); }
+.section-head h2 { font-size: clamp(1.95rem, 3.6vw, 2.75rem); }
+.section-head p { margin-top: 16px; color: var(--muted); }
+
+.btn {
+  display: inline-flex; align-items: center; justify-content: center; gap: 10px;
+  font-family: var(--font-body); font-weight: 600; font-size: 1.0125rem;
+  padding: 15px 26px; border-radius: var(--r-btn);
+  transition: background 0.25s var(--ease), color 0.25s var(--ease),
+              border-color 0.25s var(--ease), transform 0.25s var(--ease);
+  white-space: nowrap;
+}
+.btn svg { flex: none; }
+.btn:hover { transform: translateY(-2px); }
+
+.btn-primary { background: var(--clay-deep); color: var(--white); }
+.btn-primary:hover { background: var(--clay); }
+
+.btn-outline { border: 1.5px solid var(--pine); color: var(--pine); }
+.btn-outline:hover { background: var(--pine); color: var(--bone); }
+
+.btn-onDark { border: 1.5px solid rgba(244, 239, 229, 0.45); color: var(--bone); }
+.btn-onDark:hover { background: var(--bone); color: var(--pine); }
+
+.btn-sm { padding: 11px 18px; font-size: 0.95rem; }
+
+.link-quiet {
+  display: inline-flex; align-items: center; gap: 8px;
+  font-weight: 600; font-size: 0.985rem; color: var(--clay-deep);
+  border-bottom: 1px solid rgba(163, 67, 39, 0.35);
+  padding-bottom: 2px;
+  transition: gap 0.25s var(--ease), border-color 0.25s var(--ease);
+}
+.link-quiet:hover { gap: 12px; border-color: var(--clay); }
+
+/* ================= 3. Header ================= */
+.site-header {
+  position: sticky; top: 0; z-index: 120;
+  background: rgba(244, 239, 229, 0.92);
+  backdrop-filter: blur(12px); -webkit-backdrop-filter: blur(12px);
+  border-bottom: 1px solid transparent;
+  transition: border-color 0.3s var(--ease), box-shadow 0.3s var(--ease);
+}
+.site-header.scrolled { border-bottom-color: var(--line-soft); box-shadow: var(--shadow-sm); }
+
+.nav-wrap { height: var(--header-h); display: flex; align-items: center; gap: 24px; }
+
+.brand {
+  display: inline-flex; align-items: center; gap: 12px;
+  color: var(--pine); line-height: 1.15;
+}
+.brand-mark {
+  width: 40px; height: 40px; border-radius: 10px;
+  background: var(--pine); color: var(--bone);
+  display: grid; place-items: center; flex: none;
+}
+.brand-name { font-family: var(--font-display); font-weight: 500; font-size: 1.15rem; letter-spacing: -0.01em; }
+.brand-sub { display: block; font-size: 0.75rem; font-weight: 500; color: var(--muted); }
+
+.nav-links { display: none; margin-left: auto; gap: 4px; }
+.nav-links a {
+  position: relative; padding: 8px 14px;
+  font-size: 0.965rem; font-weight: 500; color: var(--ink);
+  border-radius: 8px;
+  transition: color 0.22s var(--ease);
+}
+.nav-links a:hover { color: var(--clay-deep); }
+.nav-links a.active { color: var(--pine); }
+.nav-links a.active::after {
+  content: ""; position: absolute; left: 14px; right: 14px; bottom: 2px;
+  height: 2px; background: var(--clay); border-radius: 2px;
+}
+.nav-cta { display: none; }
+
+.hamburger {
+  margin-left: auto; width: 44px; height: 44px;
+  display: inline-flex; flex-direction: column; align-items: center; justify-content: center; gap: 5px;
+  border: 1px solid var(--line); border-radius: 10px; background: var(--paper);
+}
+.hamburger span { width: 18px; height: 1.8px; border-radius: 2px; background: var(--pine); transition: transform 0.3s var(--ease), opacity 0.25s var(--ease); }
+body.menu-open .hamburger span:nth-child(1) { transform: translateY(6.8px) rotate(45deg); }
+body.menu-open .hamburger span:nth-child(2) { opacity: 0; }
+body.menu-open .hamburger span:nth-child(3) { transform: translateY(-6.8px) rotate(-45deg); }
+
+.mobile-menu {
+  display: grid; grid-template-rows: 0fr;
+  transition: grid-template-rows 0.35s var(--ease);
+  background: var(--bone); border-top: 1px solid transparent;
+}
+body.menu-open .mobile-menu { grid-template-rows: 1fr; border-top-color: var(--line-soft); }
+.mobile-menu-inner { overflow: hidden; }
+.mobile-menu nav { display: flex; flex-direction: column; padding: 12px 0 24px; }
+.mobile-menu nav a.menu-link {
+  padding: 14px 2px; font-family: var(--font-display); font-size: 1.35rem;
+  color: var(--pine); border-bottom: 1px solid var(--line-soft);
+}
+.mobile-menu .btn { margin-top: 20px; width: 100%; }
+.mobile-menu .menu-phone {
+  margin-top: 16px; display: inline-flex; align-items: center; gap: 10px;
+  color: var(--clay-deep); font-weight: 600;
+}
+
+/* ================= 4. Hero ================= */
+.hero { position: relative; padding-block: clamp(2.5rem, 5vw, 4.25rem) clamp(3.5rem, 7vw, 5.5rem); }
+.hero-grid { display: grid; gap: clamp(2.5rem, 5vw, 3.5rem); align-items: center; }
+
+.hero h1 { font-size: clamp(2.75rem, 6.2vw, 4.5rem); }
+.hero h1 .accent { color: var(--clay-deep); }
+
+.hero .lede {
+  margin-top: 20px; font-family: var(--font-display); font-weight: 400;
+  font-size: clamp(1.25rem, 2.2vw, 1.55rem); color: var(--pine);
+  line-height: 1.35; max-width: 26ch;
+}
+.hero .desc { margin-top: 18px; color: var(--muted); max-width: 46ch; }
+
+.hero-actions { margin-top: 32px; display: flex; flex-wrap: wrap; gap: 12px; }
+
+.hero-place {
+  margin-top: 28px; padding-top: 20px;
+  border-top: 1px solid var(--line);
+  display: flex; align-items: center; gap: 10px;
+  font-size: 0.955rem; color: var(--muted); max-width: 46ch;
+}
+.hero-place svg { color: var(--clay); flex: none; }
+
+.hero-figure {
+  position: relative;
+  border-radius: var(--r-img);
+  overflow: hidden;
+  background: var(--paper);
+  box-shadow: var(--shadow-md);
+  aspect-ratio: 4 / 3.4;
+}
+.hero-figure img { width: 100%; height: 100%; object-fit: cover; }
+.hero-caption {
+  position: absolute; left: 16px; bottom: 16px;
+  background: rgba(251, 248, 242, 0.94);
+  border-radius: 10px; padding: 10px 14px;
+  font-size: 0.855rem; color: var(--ink);
+  max-width: calc(100% - 32px);
+}
+
+/* ================= 5. About ================= */
+.about-grid { display: grid; gap: clamp(2.5rem, 5vw, 4.25rem); align-items: center; }
+
+.about-figure {
+  border-radius: var(--r-img); overflow: hidden;
+  aspect-ratio: 4 / 3.2; background: var(--paper); box-shadow: var(--shadow-sm);
+}
+.about-figure img { width: 100%; height: 100%; object-fit: cover; }
+
+.about-text > p { margin-top: 18px; color: var(--muted); }
+.about-text > p:first-of-type { margin-top: 20px; }
+
+.fact-list {
+  margin-top: 28px; border-top: 1px solid var(--line);
+}
+.fact-list div {
+  display: grid; grid-template-columns: 148px 1fr; gap: 16px;
+  padding: 14px 0; border-bottom: 1px solid var(--line-soft);
+  font-size: 0.985rem;
+}
+.fact-list dt { color: var(--muted); font-weight: 500; }
+.fact-list dd { color: var(--pine); font-weight: 600; }
+
+/* ================= 6. Services ================= */
+.services { background: var(--paper); border-block: 1px solid var(--line-soft); }
+
+.service-feature {
+  display: grid; gap: 28px; align-items: center;
+  padding-bottom: clamp(2.25rem, 4vw, 3.25rem);
+  margin-bottom: clamp(2.25rem, 4vw, 3.25rem);
+  border-bottom: 1px solid var(--line);
+}
+.service-feature .media {
+  border-radius: var(--r-img); overflow: hidden;
+  aspect-ratio: 16 / 9.5; background: var(--bone);
+}
+.service-feature .media img { width: 100%; height: 100%; object-fit: cover; }
+.service-feature h3 { font-family: var(--font-display); font-weight: 500; font-size: 1.75rem; letter-spacing: -0.01em; }
+.service-feature p { margin-top: 12px; color: var(--muted); }
+
+.service-grid { display: grid; gap: clamp(1.75rem, 3.5vw, 2.5rem); grid-template-columns: 1fr; }
+
+.service-item .media {
+  border-radius: var(--r-img); overflow: hidden;
+  aspect-ratio: 3 / 2; background: var(--bone);
+}
+.service-item .media img {
+  width: 100%; height: 100%; object-fit: cover;
+  transition: transform 0.55s var(--ease);
+}
+.service-item:hover .media img { transform: scale(1.04); }
+
+.service-item h3 {
+  margin-top: 16px; font-size: 1.25rem;
+  display: flex; align-items: center; gap: 10px;
+}
+.service-item h3 .icon-box {
+  width: 22px; height: 22px; color: var(--clay); flex: none;
+}
+.service-item > p { margin-top: 8px; color: var(--muted); font-size: 1rem; }
+
+.service-more {
+  display: grid; grid-template-rows: 0fr;
+  transition: grid-template-rows 0.35s var(--ease);
+}
+.service-item.open .service-more { grid-template-rows: 1fr; }
+.service-more-inner { overflow: hidden; }
+.service-more p {
+  margin-top: 10px; padding: 14px 16px;
+  background: var(--bone); border-radius: 10px;
+  font-size: 0.955rem; color: var(--ink);
+}
+.service-actions { margin-top: 12px; display: flex; flex-wrap: wrap; gap: 18px; align-items: center; }
+
+.service-toggle {
+  display: inline-flex; align-items: center; gap: 8px;
+  font-weight: 600; font-size: 0.955rem; color: var(--pine);
+}
+.service-toggle:hover { color: var(--clay-deep); }
+.service-toggle svg { width: 16px; height: 16px; }
+
+.service-note {
+  margin-top: 32px; padding: 18px 20px;
+  border: 1px solid var(--line); border-radius: var(--r-card);
+  color: var(--muted); font-size: 0.965rem; max-width: 820px;
+  background: var(--bone);
+}
+
+/* ================= 7. Physiotherapist ================= */
+.practitioner-grid { display: grid; gap: clamp(2.5rem, 5vw, 4.25rem); align-items: center; }
+
+.practitioner-figure {
+  position: relative; border-radius: var(--r-img); overflow: hidden;
+  aspect-ratio: 4 / 3.6; background: var(--paper); box-shadow: var(--shadow-sm);
+}
+.practitioner-figure img { width: 100%; height: 100%; object-fit: cover; }
+.practitioner-figure figcaption {
+  position: absolute; left: 16px; bottom: 16px;
+  background: rgba(251, 248, 242, 0.94); border-radius: 10px;
+  padding: 10px 14px; font-size: 0.855rem; color: var(--ink);
+}
+
+.role-line {
+  display: inline-flex; align-items: center; gap: 10px;
+  font-weight: 600; color: var(--clay-deep); font-size: 0.965rem;
+}
+.role-line svg { width: 18px; height: 18px; }
+.practitioner-info h2 { margin-top: 12px; font-size: clamp(1.85rem, 3.2vw, 2.45rem); }
+.practitioner-info .qual { margin-top: 6px; font-weight: 600; color: var(--pine); }
+.practitioner-info p { margin-top: 16px; color: var(--muted); }
+
+.detail-rows { margin-top: 24px; border-top: 1px solid var(--line); }
+.detail-rows li {
+  display: flex; align-items: flex-start; gap: 12px;
+  padding: 13px 0; border-bottom: 1px solid var(--line-soft);
+  font-size: 0.985rem;
+}
+.detail-rows svg { width: 20px; height: 20px; color: var(--clay); flex: none; margin-top: 3px; }
+.detail-rows strong { color: var(--pine); font-weight: 600; }
+
+.practitioner-actions { margin-top: 26px; display: flex; flex-wrap: wrap; gap: 12px; }
+
+/* ================= 8. Why choose ================= */
+.why { background: var(--pine); color: rgba(244, 239, 229, 0.82); }
+.why h2, .why h3 { color: var(--bone); }
+.why .eyebrow { color: var(--bone); }
+.why .eyebrow::before { background: var(--clay); }
+.why .section-head p { color: rgba(244, 239, 229, 0.72); }
+
+.why-grid {
+  display: grid; gap: 0;
+  border-top: 1px solid rgba(244, 239, 229, 0.18);
+}
+.why-item {
+  display: flex; gap: 16px; align-items: flex-start;
+  padding: 22px 0; border-bottom: 1px solid rgba(244, 239, 229, 0.14);
+}
+.why-item svg { width: 22px; height: 22px; color: var(--clay); flex: none; margin-top: 3px; }
+.why-item h3 { font-size: 1.125rem; }
+.why-item p { margin-top: 5px; font-size: 0.975rem; color: rgba(244, 239, 229, 0.7); max-width: 40ch; }
+
+/* ================= 9. Gallery ================= */
+.gallery-note {
+  margin-top: 18px; font-size: 0.945rem; color: var(--muted);
+  max-width: 62ch;
+}
+.gallery-note a { color: var(--clay-deep); border-bottom: 1px solid rgba(163, 67, 39, 0.35); }
+
+.gallery-grid { margin-top: 28px; column-count: 1; column-gap: 16px; }
+.gallery-item {
+  break-inside: avoid; margin-bottom: 16px;
+  position: relative; border: 0; padding: 0; width: 100%;
+  border-radius: var(--r-img); overflow: hidden;
+  cursor: zoom-in; display: block; background: var(--paper);
+}
+.gallery-item img {
+  width: 100%; height: 100%; object-fit: cover;
+  transition: transform 0.5s var(--ease);
+}
+.gallery-item:hover img { transform: scale(1.04); }
+.gallery-item .cap {
+  position: absolute; inset: auto 0 0 0;
+  padding: 28px 14px 12px;
+  background: linear-gradient(to top, rgba(22, 51, 42, 0.72), transparent);
+  color: var(--bone); font-size: 0.855rem; font-weight: 500;
+  text-align: left;
+}
+.ar-43 img { aspect-ratio: 4 / 3; }
+.ar-11 img { aspect-ratio: 1 / 1; }
+.ar-45 img { aspect-ratio: 4 / 5; }
+.ar-32 img { aspect-ratio: 3 / 2; }
+
+/* ================= 10. Steps ================= */
+.steps { background: var(--paper); border-block: 1px solid var(--line-soft); }
+.steps-grid { display: grid; gap: clamp(2rem, 4vw, 3rem); }
+.step { border-top: 2px solid var(--pine); padding-top: 20px; }
+.step .step-num {
+  font-family: var(--font-display); font-weight: 500;
+  font-size: 2.6rem; line-height: 1; color: var(--clay);
+  font-variant-numeric: tabular-nums;
+}
+.step h3 { margin-top: 14px; font-size: 1.25rem; }
+.step p { margin-top: 8px; color: var(--muted); max-width: 32ch; }
+
+/* ================= 11. Reviews ================= */
+.reviews-inner {
+  border: 1px solid var(--line); border-radius: var(--r-card);
+  background: var(--paper);
+  padding: clamp(1.75rem, 4vw, 2.75rem);
+  display: grid; gap: 28px; align-items: center;
+}
+.reviews-inner h2 { font-size: clamp(1.65rem, 3vw, 2.15rem); }
+.reviews-inner p { margin-top: 14px; color: var(--muted); max-width: 58ch; }
+.reviews-actions { margin-top: 22px; display: flex; flex-wrap: wrap; gap: 12px; }
+.reviews-aside {
+  border-left: 3px solid var(--clay);
+  padding: 4px 0 4px 20px;
+}
+.reviews-aside p { margin-top: 0; font-family: var(--font-display); font-size: 1.18rem; color: var(--pine); line-height: 1.5; }
+.reviews-aside .who { margin-top: 12px; font-family: var(--font-body); font-size: 0.925rem; color: var(--muted); }
+
+/* ================= 12. FAQ ================= */
+.faq-wrap { display: grid; gap: clamp(2.25rem, 5vw, 4rem); }
+.faq-list { border-top: 1px solid var(--line); }
+.faq-item { border-bottom: 1px solid var(--line); }
+.faq-q {
+  width: 100%; display: flex; align-items: center; gap: 18px;
+  padding: 20px 2px; text-align: left;
+  font-family: var(--font-display); font-weight: 500;
+  font-size: 1.205rem; color: var(--pine); letter-spacing: -0.005em;
+  transition: color 0.22s var(--ease);
+}
+.faq-q:hover { color: var(--clay-deep); }
+.faq-q .pm { margin-left: auto; flex: none; width: 20px; height: 20px; color: var(--clay); }
+.faq-q .pm .bar-v { transition: transform 0.3s var(--ease); transform-origin: center; }
+.faq-item.open .faq-q .pm .bar-v { transform: scaleY(0); }
+
+.faq-a { display: grid; grid-template-rows: 0fr; transition: grid-template-rows 0.35s var(--ease); }
+.faq-item.open .faq-a { grid-template-rows: 1fr; }
+.faq-a-inner { overflow: hidden; }
+.faq-a-inner > div { padding: 0 2px 20px; color: var(--muted); max-width: 68ch; }
+.faq-a-inner a { color: var(--clay-deep); border-bottom: 1px solid rgba(163, 67, 39, 0.35); }
+
+.faq-aside {
+  background: var(--pine); color: rgba(244, 239, 229, 0.8);
+  border-radius: var(--r-card); padding: 28px; align-self: start;
+}
+.faq-aside h3 { color: var(--bone); font-family: var(--font-display); font-weight: 500; font-size: 1.45rem; }
+.faq-aside p { margin-top: 12px; font-size: 0.985rem; }
+.faq-aside .btn { margin-top: 20px; width: 100%; }
+.faq-aside .phone-line {
+  margin-top: 16px; display: inline-flex; align-items: center; gap: 10px;
+  color: var(--bone); font-weight: 600;
+}
+
+/* ================= 13. Contact ================= */
+.contact { background: var(--paper); border-block: 1px solid var(--line-soft); }
+.contact-grid { display: grid; gap: clamp(2.25rem, 5vw, 3.5rem); align-items: stretch; }
+.contact-details { display: grid; gap: 22px; align-content: start; }
+
+.contact-block { display: flex; gap: 14px; }
+.contact-block .ic {
+  width: 40px; height: 40px; flex: none;
+  border: 1px solid var(--line); border-radius: 10px;
+  display: grid; place-items: center; color: var(--clay);
+  background: var(--bone);
+}
+.contact-block h3 { font-size: 1.045rem; }
+.contact-block p, .contact-block address {
+  margin-top: 5px; color: var(--muted); font-style: normal; line-height: 1.65;
+}
+.contact-block a { color: var(--clay-deep); border-bottom: 1px solid rgba(163, 67, 39, 0.35); }
+
+.contact-buttons { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 4px; }
+
+.hours-table { width: 100%; border-collapse: collapse; font-size: 0.975rem; }
+.hours-table th {
+  text-align: left; font-weight: 500; color: var(--muted);
+  padding: 5px 24px 5px 0;
+}
+.hours-table td { padding: 5px 0; color: var(--pine); font-weight: 600; }
+
+.hours-flag {
+  margin-top: 10px; display: flex; gap: 10px; align-items: flex-start;
+  font-size: 0.895rem; color: var(--muted);
+}
+.hours-flag svg { width: 16px; height: 16px; color: var(--clay); flex: none; margin-top: 3px; }
+
+.map-frame {
+  position: relative; border-radius: var(--r-card); overflow: hidden;
+  border: 1px solid var(--line); background: var(--bone);
+  min-height: 420px; box-shadow: var(--shadow-sm);
+}
+.map-frame iframe { width: 100%; height: 100%; min-height: 420px; border: 0; display: block; }
+.map-badge {
+  position: absolute; left: 16px; bottom: 16px;
+  background: var(--paper); border-radius: 10px; padding: 10px 14px;
+  font-size: 0.875rem; display: flex; align-items: center; gap: 8px;
+  box-shadow: var(--shadow-sm); max-width: calc(100% - 32px);
+}
+.map-badge svg { width: 17px; height: 17px; color: var(--clay); flex: none; }
+
+/* ================= 14. Appointment ================= */
+.appt-grid { display: grid; gap: clamp(2.25rem, 5vw, 3.75rem); align-items: start; }
+
+.appt-copy .assurance { margin-top: 24px; display: grid; gap: 12px; }
+.appt-copy .assurance li { display: flex; gap: 12px; align-items: flex-start; color: var(--muted); font-size: 0.995rem; }
+.appt-copy .assurance svg { width: 19px; height: 19px; color: var(--clay); flex: none; margin-top: 3px; }
+
+.appt-call {
+  margin-top: 26px; padding: 20px 22px;
+  border: 1px solid var(--line); border-radius: var(--r-card); background: var(--paper);
+}
+.appt-call .lbl { font-size: 0.925rem; color: var(--muted); }
+.appt-call .num-link {
+  display: inline-flex; align-items: center; gap: 10px; margin-top: 6px;
+  font-family: var(--font-display); font-size: 1.65rem; font-weight: 500;
+  color: var(--pine); letter-spacing: -0.01em;
+}
+.appt-call .num-link:hover { color: var(--clay-deep); }
+
+.appt-form {
+  background: var(--white); border: 1px solid var(--line-soft);
+  border-radius: var(--r-card); padding: clamp(1.5rem, 3.5vw, 2.5rem);
+  box-shadow: var(--shadow-sm);
+}
+.form-grid { display: grid; gap: 18px; grid-template-columns: 1fr; }
+.field { display: flex; flex-direction: column; gap: 7px; }
+.field.full { grid-column: 1 / -1; }
+.field label { font-weight: 600; font-size: 0.935rem; color: var(--pine); }
+.field label .opt { font-weight: 400; color: var(--muted); font-size: 0.865rem; }
+.field input, .field select, .field textarea {
+  font: inherit; color: var(--ink); background: var(--bone);
+  border: 1.5px solid var(--line); border-radius: var(--r-btn);
+  padding: 13px 15px; width: 100%;
+  transition: border-color 0.22s var(--ease), box-shadow 0.22s var(--ease), background 0.22s var(--ease);
+}
+.field textarea { resize: vertical; min-height: 108px; }
+.field input:focus, .field select:focus, .field textarea:focus {
+  outline: none; border-color: var(--clay); background: var(--white);
+  box-shadow: 0 0 0 4px rgba(189, 82, 50, 0.12);
+}
+.field .error { font-size: 0.855rem; color: var(--clay-deep); min-height: 1.1em; }
+.field.invalid input, .field.invalid select, .field.invalid textarea { border-color: var(--clay-deep); }
+
+.form-foot { margin-top: 22px; display: flex; flex-direction: column; gap: 12px; }
+.form-foot .btn { width: 100%; }
+.form-foot .disclaimer { font-size: 0.885rem; color: var(--muted); line-height: 1.6; }
+.form-foot .disclaimer a { color: var(--clay-deep); border-bottom: 1px solid rgba(163, 67, 39, 0.35); }
+
+.appt-success { display: none; }
+.appt-success.show { display: block; animation: fadeUp 0.5s var(--ease) both; }
+.ok-icon {
+  width: 52px; height: 52px; border-radius: 50%;
+  border: 1.5px solid var(--clay); color: var(--clay);
+  display: grid; place-items: center; margin-bottom: 18px;
+}
+.appt-success h3 { font-family: var(--font-display); font-weight: 500; font-size: 1.65rem; letter-spacing: -0.01em; }
+.appt-success > p { margin-top: 12px; color: var(--muted); }
+.summary-box {
+  margin-top: 18px; padding: 18px 20px;
+  background: var(--bone); border: 1px solid var(--line-soft); border-radius: 12px;
+  font-size: 0.965rem; color: var(--pine); white-space: pre-line; line-height: 1.8;
+  font-variant-numeric: tabular-nums;
+}
+.success-actions { margin-top: 20px; display: flex; flex-wrap: wrap; gap: 12px; }
+
+/* ================= 15. Footer ================= */
+.site-footer { background: var(--pine-deep); color: rgba(244, 239, 229, 0.72); padding-block: clamp(3rem, 6vw, 4.5rem) 0; font-size: 0.975rem; }
+.footer-grid { display: grid; gap: 32px; grid-template-columns: 1fr; padding-bottom: 36px; }
+.footer-brand .brand-name { color: var(--bone); }
+.footer-brand .brand-sub { color: rgba(244, 239, 229, 0.55); }
+.footer-brand p { margin-top: 16px; max-width: 38ch; }
+.footer-col h4 { color: var(--bone); font-family: var(--font-display); font-weight: 500; font-size: 1.15rem; margin-bottom: 14px; }
+.footer-col ul { display: grid; gap: 9px; }
+.footer-col a { color: rgba(244, 239, 229, 0.72); transition: color 0.22s var(--ease); }
+.footer-col a:hover { color: var(--bone); }
+.footer-col address { font-style: normal; line-height: 1.75; }
+.footer-col .phone-link { display: inline-flex; align-items: center; gap: 10px; margin-top: 12px; color: var(--bone); font-weight: 600; }
+
+.footer-bottom {
+  border-top: 1px solid rgba(244, 239, 229, 0.14);
+  padding-block: 22px 28px; display: grid; gap: 10px;
+  font-size: 0.855rem; color: rgba(244, 239, 229, 0.55);
+}
+.footer-bottom a { text-decoration: underline; text-underline-offset: 3px; }
+
+/* ================= 16. Floating call, lightbox ================= */
+.floating-call {
+  position: fixed; right: 18px; bottom: 18px; z-index: 110;
+  width: 56px; height: 56px; border-radius: 14px;
+  background: var(--clay-deep); color: var(--white);
+  display: grid; place-items: center;
+  box-shadow: var(--shadow-md);
+  transition: transform 0.3s var(--ease), background 0.3s var(--ease);
+}
+.floating-call:hover { transform: translateY(-3px); background: var(--clay); }
+
+.lightbox {
+  position: fixed; inset: 0; z-index: 200;
+  background: rgba(22, 51, 42, 0.88);
+  display: grid; place-items: center; padding: 18px;
+  opacity: 0; visibility: hidden;
+  transition: opacity 0.3s var(--ease), visibility 0.3s var(--ease);
+}
+.lightbox.open { opacity: 1; visibility: visible; }
+.lightbox-panel {
+  position: relative; width: min(920px, 100%);
+  background: var(--paper); border-radius: var(--r-card); overflow: hidden;
+  box-shadow: var(--shadow-md);
+  transform: translateY(16px); transition: transform 0.3s var(--ease);
+}
+.lightbox.open .lightbox-panel { transform: none; }
+.lightbox-media { aspect-ratio: 16 / 10; background: var(--bone); }
+.lightbox-media img { width: 100%; height: 100%; object-fit: cover; }
+.lightbox-caption {
+  padding: 16px 20px 20px; display: flex; flex-wrap: wrap; gap: 12px;
+  align-items: center; justify-content: space-between;
+}
+.lightbox-caption p { color: var(--muted); font-size: 0.955rem; }
+.lightbox-close {
+  position: absolute; top: 14px; right: 14px;
+  width: 42px; height: 42px; border-radius: 10px;
+  background: rgba(251, 248, 242, 0.95); color: var(--pine);
+  display: grid; place-items: center; box-shadow: var(--shadow-sm);
+  transition: transform 0.25s var(--ease);
+}
+.lightbox-close:hover { transform: rotate(90deg); }
+.lightbox-nav {
+  position: absolute; top: 50%; transform: translateY(-50%);
+  width: 44px; height: 44px; border-radius: 10px;
+  background: rgba(251, 248, 242, 0.95); color: var(--pine);
+  display: grid; place-items: center; box-shadow: var(--shadow-sm);
+}
+.lightbox-nav.prev { left: 14px; }
+.lightbox-nav.next { right: 14px; }
+.lightbox-nav:hover { background: var(--white); transform: translateY(-50%) scale(1.05); }
+
+/* ================= 17. Motion ================= */
+.reveal { opacity: 0; transform: translateY(14px); transition: opacity 0.7s var(--ease), transform 0.7s var(--ease); }
+.reveal.in { opacity: 1; transform: none; }
+.d1 { transition-delay: 0.08s; }
+.d2 { transition-delay: 0.16s; }
+.d3 { transition-delay: 0.24s; }
+
+@keyframes fadeUp {
+  from { opacity: 0; transform: translateY(14px); }
+  to { opacity: 1; transform: none; }
+}
+
+.img-fallback {
+  background:
+    linear-gradient(135deg, rgba(31, 66, 55, 0.08), rgba(189, 82, 50, 0.08)),
+    var(--paper) !important;
+}
+.img-fallback img { visibility: hidden; }
+
+/* ================= 18. Responsive ================= */
+@media (min-width: 640px) {
+  .service-grid { grid-template-columns: repeat(2, 1fr); }
+  .steps-grid { grid-template-columns: repeat(3, 1fr); }
+  .gallery-grid { column-count: 2; }
+  .form-grid { grid-template-columns: repeat(2, 1fr); }
+  .why-grid { column-gap: 48px; }
+}
+
+@media (min-width: 880px) {
+  .nav-links { display: flex; }
+  .nav-cta { display: inline-flex; margin-left: 8px; }
+  .hamburger { display: none; }
+  .mobile-menu { display: none; }
+
+  .hero-grid {
+    grid-template-columns: 1fr 1.08fr;
+    gap: 56px;
+  }
+  .hero-figure { margin-right: calc(-50vw + 50%); border-radius: var(--r-img) 0 0 var(--r-img); aspect-ratio: 5 / 4; }
+
+  .about-grid { grid-template-columns: 1fr 1.1fr; gap: 56px; }
+
+  .service-feature { grid-template-columns: 1.15fr 1fr; gap: 48px; }
+  .service-grid { grid-template-columns: repeat(3, 1fr); }
+
+  .practitioner-grid { grid-template-columns: 1fr 1.15fr; gap: 56px; }
+
+  .why-grid { grid-template-columns: repeat(2, 1fr); column-gap: 56px; }
+
+  .gallery-grid { column-count: 3; }
+
+  .reviews-inner { grid-template-columns: 1.3fr 1fr; gap: 48px; }
+
+  .faq-wrap { grid-template-columns: 1.55fr 0.85fr; }
+
+  .contact-grid { grid-template-columns: 0.92fr 1.08fr; }
+
+  .appt-grid { grid-template-columns: 0.9fr 1.1fr; gap: 56px; }
+
+  .footer-grid { grid-template-columns: 1.4fr 0.85fr 1fr 1.1fr; gap: 40px; }
+  .footer-bottom { grid-template-columns: 1fr auto; align-items: center; }
+}
+
+@media (min-width: 1140px) {
+  .floating-call { display: none; }
+}
+@media (max-width: 879px) {
+  .floating-call { display: grid; }
+}
+
+/* ================= 19. Reduced motion ================= */
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  *, *::before, *::after { animation-duration: 0.001s !important; transition-duration: 0.001s !important; }
+  .reveal { opacity: 1; transform: none; }
+}
+</style>
+</head>
+<body>
+
+<a class="skip-link" href="#main">Skip to main content</a>
+
+<!-- ============ ICON SPRITE (one line set, one stroke, one size) ============ -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+  <defs>
+    <g id="i-base" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"></g>
+  </defs>
+  <symbol id="ic-pin" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s6-5.5 6-10a6 6 0 1 0-12 0c0 4.5 6 10 6 10z"/><circle cx="12" cy="11" r="2.2"/></symbol>
+  <symbol id="ic-phone" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.13.96.36 1.9.7 2.8a2 2 0 0 1-.45 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.25a2 2 0 0 1 2.1-.45c.9.34 1.84.57 2.8.7a2 2 0 0 1 1.7 2.02z"/></symbol>
+  <symbol id="ic-clock" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 7.5V12l3 2"/></symbol>
+  <symbol id="ic-calendar" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><rect x="3.5" y="5" width="17" height="16" rx="3"/><path d="M8 3v4M16 3v4M3.5 11h17"/></symbol>
+  <symbol id="ic-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></symbol>
+  <symbol id="ic-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></symbol>
+  <symbol id="ic-plus" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round"><path d="M5 12h14"/><path class="bar-v" d="M12 5v14"/></symbol>
+  <symbol id="ic-close" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round"><path d="M6 6l12 12M18 6L6 18"/></symbol>
+  <symbol id="ic-chevron-l" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M15 6l-6 6 6 6"/></symbol>
+  <symbol id="ic-chevron-r" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M9 6l6 6-6 6"/></symbol>
+  <symbol id="ic-user" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="3.4"/><path d="M5 20c1.6-4 4.1-5.8 7-5.8s5.4 1.8 7 5.8"/></symbol>
+  <symbol id="ic-heart" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20s-7-4.4-7-9.4A3.9 3.9 0 0 1 12 8.2 3.9 3.9 0 0 1 19 10.6c0 5-7 9.4-7 9.4z"/></symbol>
+  <symbol id="ic-pulse" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12h4l2.5-6 4 12 2.5-6h5"/></symbol>
+  <symbol id="ic-lungs" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4v9"/><path d="M9.5 9c-2 0-3.5 2.2-3.5 4.8S5.2 19.5 7.2 19.5h2.3v-4.9c0-1.1-.4-2.1-1.1-2.9"/><path d="M14.5 9c2 0 3.5 2.2 3.5 4.8s-.7 4.7-2.7 4.7h-2.3v-4.9c0-1.1.4-2.1 1.1-2.9"/></symbol>
+  <symbol id="ic-heartpulse" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20s-7-4.4-7-9.4A3.9 3.9 0 0 1 12 8.2 3.9 3.9 0 0 1 19 10.6c0 5-7 9.4-7 9.4z"/><path d="M6 12h2.6l1.4-2.2 2 4.2 1.4-2H18"/></symbol>
+  <symbol id="ic-joint" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><circle cx="8" cy="8" r="2.6"/><circle cx="16" cy="16" r="2.6"/><path d="M10 10l4 4"/></symbol>
+  <symbol id="ic-activity" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M4 18c2-6 5-9 8-9s5 2 6 5"/><circle cx="17" cy="6.5" r="1.8"/></symbol>
+  <symbol id="ic-brainwave" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="8"/><path d="M8 12c1-1.5 2.5-1.5 4 0s3 1.5 4 0"/></symbol>
+  <symbol id="ic-child" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="7" r="3"/><path d="M12 10v6M9 20l3-4 3 4M8 13h8"/></symbol>
+  <symbol id="ic-venus" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="9" r="5"/><path d="M12 14v7M9 18h6"/></symbol>
+  <symbol id="ic-bandage" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><g transform="rotate(-45 12 12)"><rect x="3.5" y="8" width="17" height="8" rx="4"/><path d="M12 8v8"/><path d="M9 11h.01M15 13h.01"/></g></symbol>
+  <symbol id="ic-clipboard" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><rect x="6" y="4" width="12" height="17" rx="2.5"/><path d="M9.5 4.5h5M9 10h6M9 14h6M9 18h3"/></symbol>
+  <symbol id="ic-chat" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M20 12a8 8 0 0 1-11.6 7.1L4 20l1-4A8 8 0 1 1 20 12z"/></symbol>
+  <symbol id="ic-shield" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l7.5 3.2v4.9c0 5-3.2 8.4-7.5 10.3C7.7 19.5 4.5 16.1 4.5 11.1V6.2z"/><path d="M9 12l2.2 2.2L15.2 10"/></symbol>
+  <symbol id="ic-info" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M12 8h.01M12 11v5"/></symbol>
+  <symbol id="ic-direction" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M3 11l18-8-8 18-2-8z"/></symbol>
+  <symbol id="ic-copy" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M6 15H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h8a2 2 0 0 1 2 2v1"/></symbol>
+  <symbol id="ic-mark" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"><path d="M4 17c2-6 5-9 8-9s5 2 6 5"/><circle cx="17" cy="6" r="1.6"/></symbol>
+</svg>
+
+<!-- ================= HEADER ================= -->
+<header class="site-header" id="top">
+  <div class="container nav-wrap">
+    <a class="brand" href="#home" aria-label="Modern Physiotherapy Clinic — home">
+      <span class="brand-mark"><svg width="22" height="22"><use href="#ic-mark"/></svg></span>
+      <span>
+        <span class="brand-name">Modern Physiotherapy Clinic</span>
+        <span class="brand-sub">Girish Park, Kolkata</span>
+      </span>
+    </a>
+
+    <nav class="nav-links" aria-label="Primary">
+      <a href="#home" data-nav>Home</a>
+      <a href="#about" data-nav>About</a>
+      <a href="#services" data-nav>Services</a>
+      <a href="#physiotherapist" data-nav>Our physiotherapist</a>
+      <a href="#gallery" data-nav>Gallery</a>
+      <a href="#contact" data-nav>Contact</a>
+    </nav>
+
+    <a class="btn btn-primary btn-sm nav-cta" href="#appointment">Book an appointment</a>
+
+    <button class="hamburger" id="menuBtn" aria-label="Open menu" aria-expanded="false" aria-controls="mobileMenu">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+
+  <div class="mobile-menu" id="mobileMenu">
+    <div class="mobile-menu-inner">
+      <div class="container">
+        <nav aria-label="Mobile">
+          <a class="menu-link" href="#home">Home</a>
+          <a class="menu-link" href="#about">About</a>
+          <a class="menu-link" href="#services">Services</a>
+          <a class="menu-link" href="#physiotherapist">Our physiotherapist</a>
+          <a class="menu-link" href="#gallery">Gallery</a>
+          <a class="menu-link" href="#contact">Contact</a>
+          <a class="btn btn-primary" href="#appointment">Book an appointment</a>
+          <a class="menu-phone" href="tel:+919062851505">
+            <svg width="18" height="18"><use href="#ic-phone"/></svg>
+            +91 90628 51505
+          </a>
+        </nav>
+      </div>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+
+  <!-- ================= HERO ================= -->
+  <section class="hero" id="home">
+    <div class="container hero-grid">
+      <div class="hero-copy">
+        <p class="eyebrow reveal">Physiotherapy clinic in Girish Park</p>
+        <h1 class="reveal d1">Move better.<br>Feel better.<br><span class="accent">Live better.</span></h1>
+        <p class="lede reveal d2">Personalised physiotherapy and rehabilitation in Girish Park, Kolkata.</p>
+        <p class="desc reveal d2">Take a step towards better movement and improved physical well-being with professional physiotherapy care focused on your individual needs.</p>
+
+        <div class="hero-actions reveal d3">
+          <a class="btn btn-primary" href="#appointment">
+            Book an appointment
+            <svg width="17" height="17"><use href="#ic-arrow"/></svg>
+          </a>
+          <a class="btn btn-outline" href="tel:+919062851505">
+            <svg width="17" height="17"><use href="#ic-phone"/></svg>
+            Call the clinic
+          </a>
+        </div>
+
+        <p class="hero-place reveal d3">
+          <svg width="18" height="18"><use href="#ic-pin"/></svg>
+          44A, Vivekananda Road, near Girish Park Metro Station, Kolkata
+        </p>
+      </div>
+
+      <figure class="hero-figure reveal d2">
+        <img
+          src="https://images.pexels.com/photos/20860579/pexels-photo-20860579.jpeg?auto=compress&cs=tinysrgb&w=1400"
+          srcset="https://images.pexels.com/photos/20860579/pexels-photo-20860579.jpeg?auto=compress&cs=tinysrgb&w=800 800w, https://images.pexels.com/photos/20860579/pexels-photo-20860579.jpeg?auto=compress&cs=tinysrgb&w=1400 1400w"
+          sizes="(min-width: 880px) 52vw, 92vw"
+          alt="Physiotherapist supporting a patient through a guided leg stretch during a treatment session"
+          width="1400" height="1120" loading="eager">
+        <figcaption class="hero-caption">Guided movement, assessed and adjusted to the individual</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- ================= ABOUT ================= -->
+  <section class="pad" id="about">
+    <div class="container about-grid">
+      <figure class="about-figure reveal">
+        <img
+          src="https://images.pexels.com/photos/5793653/pexels-photo-5793653.jpeg?auto=compress&cs=tinysrgb&w=1100"
+          alt="Physiotherapist performing a hands-on manual therapy technique with a patient on a treatment table"
+          width="1100" height="880" loading="lazy">
+      </figure>
+
+      <div class="about-text">
+        <p class="eyebrow reveal">About the clinic</p>
+        <h2 class="reveal d1">Care that helps you move forward</h2>
+        <p class="reveal d1">Modern Physiotherapy Clinic is a physiotherapy and rehabilitation practice in Girish Park, Kolkata, located at 44A, Vivekananda Road — a short walk from Girish Park Metro Station. The clinic is associated with physiotherapist Dr. Abhishek Kumar Sharma (BPTh/BPT).</p>
+        <p class="reveal d2">Physiotherapy works best when it begins with a careful understanding of the individual. Appropriate assessment, a clear explanation of findings, and rehabilitation suited to your condition and daily routine all help make treatment purposeful and manageable — whether you are recovering from an injury, managing joint discomfort, or seeking guidance for movement difficulties.</p>
+
+        <dl class="fact-list reveal d2">
+          <div><dt>Location</dt><dd class="num">44A, Vivekananda Road, Girish Park</dd></div>
+          <div><dt>Physiotherapist</dt><dd>Dr. Abhishek Kumar Sharma (BPTh/BPT)</dd></div>
+          <div><dt>Consultation fee</dt><dd class="num">₹400 (indicative — please confirm)</dd></div>
+          <div><dt>Hours</dt><dd class="num">Monday–Saturday, evening clinic</dd></div>
+        </dl>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= SERVICES ================= -->
+  <section class="services pad" id="services">
+    <div class="container">
+      <div class="section-head">
+        <p class="eyebrow reveal">Physiotherapy services</p>
+        <h2 class="reveal d1">Treatment categories listed for the clinic</h2>
+        <p class="reveal d1">Categories drawn from the clinic's and its physiotherapist's public listings, from orthopaedic and sports rehabilitation to respiratory, cardiopulmonary and paediatric care.</p>
+      </div>
+
+      <!-- featured (varied rhythm, not a uniform grid) -->
+      <article class="service-feature reveal">
+        <div class="media">
+          <img src="https://images.pexels.com/photos/6648566/pexels-photo-6648566.jpeg?auto=compress&cs=tinysrgb&w=1200"
+               alt="Two people practising a calm guided breathing exercise seated on a floor" width="1200" height="712" loading="lazy">
+        </div>
+        <div>
+          <h3>Respiratory physiotherapy</h3>
+          <p>Support for patients with respiratory conditions through appropriate physiotherapy and rehabilitation — the category the clinic is listed under on public profiles.</p>
+          <div class="service-actions">
+            <button class="service-toggle" type="button" data-toggle-more aria-expanded="false">
+              Details <svg><use href="#ic-plus"/></svg>
+            </button>
+            <button class="link-quiet" type="button" data-ask="Respiratory Physiotherapy">
+              Ask about this service <svg width="15" height="15"><use href="#ic-arrow"/></svg>
+            </button>
+          </div>
+          <div class="service-more"><div class="service-more-inner"><p>May include breathing exercises, positioning and activity guidance, alongside the medical treatment prescribed by your doctor.</p></div></div>
+        </div>
+      </article>
+
+      <div class="service-grid">
+
+        <article class="service-item reveal">
+          <div class="media"><img src="https://images.pexels.com/photos/7579820/pexels-photo-7579820.jpeg?auto=compress&cs=tinysrgb&w=900" alt="Clinician discussing chest imaging results with a patient in a medical office" width="900" height="600" loading="lazy"></div>
+          <h3><svg class="icon-box"><use href="#ic-heartpulse"/></svg>Cardiopulmonary rehabilitation</h3>
+          <p>Rehabilitation support focused on cardiovascular and pulmonary function.</p>
+          <div class="service-actions">
+            <button class="service-toggle" type="button" data-toggle-more aria-expanded="false">Details <svg><use href="#ic-plus"/></svg></button>
+            <button class="link-quiet" type="button" data-ask="Cardiopulmonary Rehabilitation">Ask <svg width="15" height="15"><use href="#ic-arrow"/></svg></button>
+          </div>
+          <div class="service-more"><div class="service-more-inner"><p>Rehabilitation that considers endurance, breathing and a safe return to everyday activity, coordinated with your medical care where needed.</p></div></div>
+        </article>
+
+        <article class="service-item reveal d1">
+          <div class="media"><img src="https://images.pexels.com/photos/20860586/pexels-photo-20860586.jpeg?auto=compress&cs=tinysrgb&w=900" alt="Physiotherapist assessing a patient with back discomfort in a clinic setting" width="900" height="600" loading="lazy"></div>
+          <h3><svg class="icon-box"><use href="#ic-joint"/></svg>Orthopaedic physiotherapy</h3>
+          <p>Physiotherapy support for musculoskeletal conditions, joint problems and injuries.</p>
+          <div class="service-actions">
+            <button class="service-toggle" type="button" data-toggle-more aria-expanded="false">Details <svg><use href="#ic-plus"/></svg></button>
+            <button class="link-quiet" type="button" data-ask="Orthopaedic Physiotherapy">Ask <svg width="15" height="15"><use href="#ic-arrow"/></svg></button>
+          </div>
+          <div class="service-more"><div class="service-more-inner"><p>Assessment-led care for back, neck, shoulder, knee and other joint problems, with treatment matched to your diagnosis and daily demands.</p></div></div>
+        </article>
+
+        <article class="service-item reveal d2">
+          <div class="media"><img src="https://images.pexels.com/photos/20860582/pexels-photo-20860582.jpeg?auto=compress&cs=tinysrgb&w=900" alt="Physiotherapist guiding a patient through leg stretching exercises on a treatment table" width="900" height="600" loading="lazy"></div>
+          <h3><svg class="icon-box"><use href="#ic-activity"/></svg>Sports injury rehabilitation</h3>
+          <p>Rehabilitation support for sports-related injuries and movement limitations.</p>
+          <div class="service-actions">
+            <button class="service-toggle" type="button" data-toggle-more aria-expanded="false">Details <svg><use href="#ic-plus"/></svg></button>
+            <button class="link-quiet" type="button" data-ask="Sports Injury Rehabilitation">Ask <svg width="15" height="15"><use href="#ic-arrow"/></svg></button>
+          </div>
+          <div class="service-more"><div class="service-more-inner"><p>Structured rehabilitation aimed at restoring movement, strength and confidence after a sports injury, with appropriate progression over time.</p></div></div>
+        </article>
+
+        <article class="service-item reveal">
+          <div class="media"><img src="https://images.pexels.com/photos/33786/hands-walking-stick-elderly-old-person.jpg?auto=compress&cs=tinysrgb&w=900" alt="Close-up of an older person's hands holding a walking stick during mobility practice" width="900" height="600" loading="lazy"></div>
+          <h3><svg class="icon-box"><use href="#ic-brainwave"/></svg>Neurological rehabilitation</h3>
+          <p>Physiotherapy support for patients experiencing neurological movement difficulties.</p>
+          <div class="service-actions">
+            <button class="service-toggle" type="button" data-toggle-more aria-expanded="false">Details <svg><use href="#ic-plus"/></svg></button>
+            <button class="link-quiet" type="button" data-ask="Neurological Rehabilitation">Ask <svg width="15" height="15"><use href="#ic-arrow"/></svg></button>
+          </div>
+          <div class="service-more"><div class="service-more-inner"><p>Rehabilitation focused on balance, mobility and functional movement for conditions affecting the nervous system, planned around the individual.</p></div></div>
+        </article>
+
+        <article class="service-item reveal d1">
+          <div class="media"><img src="https://images.pexels.com/photos/7427582/pexels-photo-7427582.jpeg?auto=compress&cs=tinysrgb&w=900" alt="A parent and child using exercise balls during a movement activity" width="900" height="600" loading="lazy"></div>
+          <h3><svg class="icon-box"><use href="#ic-child"/></svg>Paediatric physiotherapy</h3>
+          <p>Physiotherapy support for children with appropriate individual assessments.</p>
+          <div class="service-actions">
+            <button class="service-toggle" type="button" data-toggle-more aria-expanded="false">Details <svg><use href="#ic-plus"/></svg></button>
+            <button class="link-quiet" type="button" data-ask="Paediatric Physiotherapy">Ask <svg width="15" height="15"><use href="#ic-arrow"/></svg></button>
+          </div>
+          <div class="service-more"><div class="service-more-inner"><p>Gentle, age-appropriate assessment and exercise-based support for children's movement and development concerns, with parents involved throughout.</p></div></div>
+        </article>
+
+        <article class="service-item reveal d2">
+          <div class="media"><img src="https://images.pexels.com/photos/5793950/pexels-photo-5793950.jpeg?auto=compress&cs=tinysrgb&w=900" alt="Female patient receiving hands-on physiotherapy treatment in a well-lit clinic room" width="900" height="600" loading="lazy"></div>
+          <h3><svg class="icon-box"><use href="#ic-venus"/></svg>Women's health physiotherapy</h3>
+          <p>Physiotherapy support relating to women's health and physical rehabilitation.</p>
+          <div class="service-actions">
+            <button class="service-toggle" type="button" data-toggle-more aria-expanded="false">Details <svg><use href="#ic-plus"/></svg></button>
+            <button class="link-quiet" type="button" data-ask="Women's Health Physiotherapy">Ask <svg width="15" height="15"><use href="#ic-arrow"/></svg></button>
+          </div>
+          <div class="service-more"><div class="service-more-inner"><p>Physiotherapy addressing physical concerns related to different stages of life, handled with care, privacy and clear communication.</p></div></div>
+        </article>
+
+        <article class="service-item reveal">
+          <div class="media"><img src="https://images.pexels.com/photos/5793796/pexels-photo-5793796.jpeg?auto=compress&cs=tinysrgb&w=900" alt="Therapist providing shoulder treatment to a patient during a therapy session" width="900" height="600" loading="lazy"></div>
+          <h3><svg class="icon-box"><use href="#ic-pulse"/></svg>Joint pain management</h3>
+          <p>Physiotherapy approaches for joint discomfort, mobility and functional movement.</p>
+          <div class="service-actions">
+            <button class="service-toggle" type="button" data-toggle-more aria-expanded="false">Details <svg><use href="#ic-plus"/></svg></button>
+            <button class="link-quiet" type="button" data-ask="Joint Pain Management">Ask <svg width="15" height="15"><use href="#ic-arrow"/></svg></button>
+          </div>
+          <div class="service-more"><div class="service-more-inner"><p>Hands-on treatment, exercise and practical advice to help you move more comfortably and manage day-to-day joint strain.</p></div></div>
+        </article>
+
+        <article class="service-item reveal d1">
+          <div class="media"><img src="https://images.pexels.com/photos/20860580/pexels-photo-20860580.jpeg?auto=compress&cs=tinysrgb&w=900" alt="Physiotherapist assisting a patient with rehabilitation exercises on a treatment table" width="900" height="600" loading="lazy"></div>
+          <h3><svg class="icon-box"><use href="#ic-bandage"/></svg>Post-injury rehabilitation</h3>
+          <p>Rehabilitation support following injuries and appropriate medical assessment.</p>
+          <div class="service-actions">
+            <button class="service-toggle" type="button" data-toggle-more aria-expanded="false">Details <svg><use href="#ic-plus"/></svg></button>
+            <button class="link-quiet" type="button" data-ask="Post-Injury Rehabilitation">Ask <svg width="15" height="15"><use href="#ic-arrow"/></svg></button>
+          </div>
+          <div class="service-more"><div class="service-more-inner"><p>Once an injury has been medically assessed, physiotherapy can help rebuild movement and function step by step.</p></div></div>
+        </article>
+
+        <article class="service-item reveal d2">
+          <div class="media"><img src="https://images.pexels.com/photos/20860619/pexels-photo-20860619.jpeg?auto=compress&cs=tinysrgb&w=900" alt="Physiotherapist assisting a patient with supported stretching exercises indoors" width="900" height="600" loading="lazy"></div>
+          <h3><svg class="icon-box"><use href="#ic-clipboard"/></svg>Clinical physiotherapy</h3>
+          <p>Individualised physiotherapy care based on patient assessment.</p>
+          <div class="service-actions">
+            <button class="service-toggle" type="button" data-toggle-more aria-expanded="false">Details <svg><use href="#ic-plus"/></svg></button>
+            <button class="link-quiet" type="button" data-ask="Clinical Physiotherapy">Ask <svg width="15" height="15"><use href="#ic-arrow"/></svg></button>
+          </div>
+          <div class="service-more"><div class="service-more-inner"><p>Not sure which category fits your situation? An initial assessment is the starting point — the physiotherapist will discuss what is appropriate for you.</p></div></div>
+        </article>
+
+      </div>
+
+      <p class="service-note reveal">
+        These service categories come from publicly listed profiles for the clinic and the associated physiotherapist. Availability of individual services may change — please contact the clinic to confirm which services are currently offered before your visit.
+      </p>
+    </div>
+  </section>
+
+  <!-- ================= PHYSIOTHERAPIST ================= -->
+  <section class="pad" id="physiotherapist">
+    <div class="container practitioner-grid">
+      <figure class="practitioner-figure reveal">
+        <img src="https://images.pexels.com/photos/20860587/pexels-photo-20860587.jpeg?auto=compress&cs=tinysrgb&w=1100"
+             alt="Physiotherapist carrying out leg therapy for a patient in a clinical treatment room"
+             width="1100" height="990" loading="lazy">
+        <figcaption>Treatment imagery for illustration — an official portrait is added with the practitioner's approval</figcaption>
+      </figure>
+
+      <div class="practitioner-info">
+        <p class="role-line reveal"><svg><use href="#ic-user"/></svg>Physiotherapist · Girish Park, Kolkata</p>
+        <h2 class="reveal d1">Dr. Abhishek Kumar Sharma</h2>
+        <p class="qual reveal d1">Physiotherapist · BPTh/BPT</p>
+        <p class="reveal d1">Dr. Sharma is the physiotherapist associated with Modern Physiotherapy Clinic. He holds a BPTh/BPT qualification and works in physiotherapy and rehabilitation care, with publicly listed practice interests including physiotherapy, cardiovascular and pulmonary physiotherapy, and respiratory physiotherapy.</p>
+        <p class="reveal d2">His professional listings describe a practice centred on assessment-led physiotherapy — understanding the individual problem first, then discussing suitable treatment and rehabilitation options in clear terms.</p>
+
+        <ul class="detail-rows reveal d2">
+          <li><svg><use href="#ic-clipboard"/></svg><span><strong>Qualification</strong> — BPTh/BPT</span></li>
+          <li><svg><use href="#ic-pin"/></svg><span><strong>Practices at</strong> — 44A, Vivekananda Road, Girish Park, Kolkata</span></li>
+          <li><svg><use href="#ic-info"/></svg><span><strong>Consultation fee</strong> — ₹400 as listed on public profiles; please confirm with the clinic</span></li>
+        </ul>
+
+        <div class="practitioner-actions reveal d3">
+          <a class="btn btn-primary" href="#appointment">Request an appointment</a>
+          <a class="btn btn-outline" href="tel:+919062851505">
+            <svg width="17" height="17"><use href="#ic-phone"/></svg>
+            Call the clinic
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= WHY CHOOSE ================= -->
+  <section class="why pad" id="why">
+    <div class="container">
+      <div class="section-head">
+        <p class="eyebrow reveal">Why patients choose the clinic</p>
+        <h2 class="reveal d1">Thoughtful physiotherapy, close to home</h2>
+      </div>
+
+      <div class="why-grid">
+        <div class="why-item reveal">
+          <svg><use href="#ic-user"/></svg>
+          <div><h3>Individualised physiotherapy care</h3><p>Treatment shaped around your assessment, condition and daily routine.</p></div>
+        </div>
+        <div class="why-item reveal d1">
+          <svg><use href="#ic-heart"/></svg>
+          <div><h3>Patient-focused approach</h3><p>Your questions, comfort and goals guide each consultation and treatment decision.</p></div>
+        </div>
+        <div class="why-item reveal">
+          <svg><use href="#ic-pulse"/></svg>
+          <div><h3>Rehabilitation-oriented treatment</h3><p>Care that looks beyond the immediate complaint, towards lasting movement and function.</p></div>
+        </div>
+        <div class="why-item reveal d1">
+          <svg><use href="#ic-pin"/></svg>
+          <div><h3>Convenient central Kolkata location</h3><p>At 44A, Vivekananda Road — a short walk from Girish Park Metro Station.</p></div>
+        </div>
+        <div class="why-item reveal">
+          <svg><use href="#ic-shield"/></svg>
+          <div><h3>Professional physiotherapy guidance</h3><p>Care delivered by a qualified physiotherapist (BPTh/BPT) with a clinical outlook.</p></div>
+        </div>
+        <div class="why-item reveal d1">
+          <svg><use href="#ic-chat"/></svg>
+          <div><h3>Clear communication</h3><p>Findings, treatment options and next steps explained in straightforward language.</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= GALLERY ================= -->
+  <section class="pad" id="gallery">
+    <div class="container">
+      <div class="section-head" style="margin-bottom:0;">
+        <p class="eyebrow reveal">Gallery</p>
+        <h2 class="reveal d1">Physiotherapy care and clinical settings</h2>
+        <p class="gallery-note reveal d1">These photographs show physiotherapy treatment and clinical environments and are used for illustration (Pexels free licence). Photographs of Modern Physiotherapy Clinic itself — its signage, rooms and equipment — are published on its <a href="https://www.google.com/maps/place/Modern+Physiotherapy+Clinic/@22.5952074,88.3415898,17z/" target="_blank" rel="noopener">Google Maps listing</a>.</p>
+      </div>
+
+      <div class="gallery-grid">
+        <button class="gallery-item ar-43 reveal" type="button" data-caption="Reception and waiting area — clinical environment">
+          <img src="https://images.pexels.com/photos/33812025/pexels-photo-33812025.jpeg?auto=compress&cs=tinysrgb&w=1000" alt="Warm medical reception area with wood-panelled counter and waiting seats" width="1000" height="750" loading="lazy">
+          <span class="cap">Reception and waiting area</span>
+        </button>
+        <button class="gallery-item ar-45 reveal" type="button" data-caption="Manual therapy during a physiotherapy session">
+          <img src="https://images.pexels.com/photos/5793653/pexels-photo-5793653.jpeg?auto=compress&cs=tinysrgb&w=900" alt="Physiotherapist performing manual therapy on a patient's back" width="900" height="1125" loading="lazy">
+          <span class="cap">Manual therapy</span>
+        </button>
+        <button class="gallery-item ar-11 reveal" type="button" data-caption="Consultation and discussion of a care plan">
+          <img src="https://images.pexels.com/photos/3992806/pexels-photo-3992806.jpeg?auto=compress&cs=tinysrgb&w=900" alt="Doctor in consultation with a patient at a medical clinic discussing treatment" width="900" height="900" loading="lazy">
+          <span class="cap">Consultation</span>
+        </button>
+        <button class="gallery-item ar-43 reveal" type="button" data-caption="Guided rehabilitation exercise">
+          <img src="https://images.pexels.com/photos/20860587/pexels-photo-20860587.jpeg?auto=compress&cs=tinysrgb&w=1000" alt="Physiotherapist carrying out leg therapy for a patient in a treatment room" width="1000" height="750" loading="lazy">
+          <span class="cap">Guided rehabilitation</span>
+        </button>
+        <button class="gallery-item ar-32 reveal" type="button" data-caption="Bright clinic waiting room">
+          <img src="https://images.pexels.com/photos/8459996/pexels-photo-8459996.jpeg?auto=compress&cs=tinysrgb&w=1000" alt="Bright and clean medical waiting room with modern seating" width="1000" height="667" loading="lazy">
+          <span class="cap">Waiting room</span>
+        </button>
+        <button class="gallery-item ar-45 reveal" type="button" data-caption="One-to-one physiotherapy guidance">
+          <img src="https://images.pexels.com/photos/7296459/pexels-photo-7296459.jpeg?auto=compress&cs=tinysrgb&w=900" alt="Therapist providing one-to-one care to a patient during a session" width="900" height="1125" loading="lazy">
+          <span class="cap">One-to-one guidance</span>
+        </button>
+        <button class="gallery-item ar-11 reveal" type="button" data-caption="Clinician at the consultation desk">
+          <img src="https://images.pexels.com/photos/7578800/pexels-photo-7578800.jpeg?auto=compress&cs=tinysrgb&w=900" alt="Clinician in a white coat seated at a consultation desk" width="900" height="900" loading="lazy">
+          <span class="cap">Consultation desk</span>
+        </button>
+        <button class="gallery-item ar-43 reveal" type="button" data-caption="Discussion of findings with a patient">
+          <img src="https://images.pexels.com/photos/7579831/pexels-photo-7579831.jpeg?auto=compress&cs=tinysrgb&w=1000" alt="Doctor and patient engaging in a positive consultation in a bright clinic setting" width="1000" height="750" loading="lazy">
+          <span class="cap">Discussing findings</span>
+        </button>
+        <button class="gallery-item ar-32 reveal" type="button" data-caption="Shoulder and upper-limb treatment">
+          <img src="https://images.pexels.com/photos/2475878/pexels-photo-2475878.jpeg?auto=compress&cs=tinysrgb&w=1000" alt="Therapist working on a patient's shoulder during a treatment session" width="1000" height="667" loading="lazy">
+          <span class="cap">Upper-limb treatment</span>
+        </button>
+      </div>
+
+      <div class="gallery-actions" style="margin-top:28px;display:flex;flex-wrap:wrap;gap:14px;align-items:center;">
+        <a class="btn btn-outline btn-sm" href="https://www.google.com/maps/place/Modern+Physiotherapy+Clinic/@22.5952074,88.3415898,17z/" target="_blank" rel="noopener">
+          See the clinic's own photos on Google Maps
+          <svg width="15" height="15"><use href="#ic-arrow"/></svg>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= HOW IT WORKS ================= -->
+  <section class="steps pad" id="process">
+    <div class="container">
+      <div class="section-head">
+        <p class="eyebrow reveal">How it works</p>
+        <h2 class="reveal d1">Three steps to your first visit</h2>
+      </div>
+
+      <div class="steps-grid">
+        <div class="step reveal">
+          <div class="step-num num">1</div>
+          <h3>Get in touch</h3>
+          <p>Contact the clinic to discuss your appointment requirements — by phone or through the request form on this page.</p>
+        </div>
+        <div class="step reveal d1">
+          <div class="step-num num">2</div>
+          <h3>Initial assessment</h3>
+          <p>Meet the physiotherapist for an appropriate assessment of your condition, movement and concerns.</p>
+        </div>
+        <div class="step reveal d2">
+          <div class="step-num num">3</div>
+          <h3>Personalised care</h3>
+          <p>Discuss suitable physiotherapy and rehabilitation options, with a plan that fits your needs.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= REVIEWS ================= -->
+  <section class="pad" id="reviews" style="padding-top:0;">
+    <div class="container">
+      <div class="reviews-inner reveal">
+        <div>
+          <p class="eyebrow">Patient feedback</p>
+          <h2>Read what patients write about their visits</h2>
+          <p>Honest patient feedback belongs where it was originally posted. Read the clinic's genuine reviews on Google and Practo — and leave your own after your visit.</p>
+          <div class="reviews-actions">
+            <a class="btn btn-primary btn-sm" href="https://www.google.com/maps/place/Modern+Physiotherapy+Clinic/@22.5952074,88.3415898,17z/" target="_blank" rel="noopener">
+              Read Google reviews <svg width="15" height="15"><use href="#ic-arrow"/></svg>
+            </a>
+            <a class="btn btn-outline btn-sm" href="https://www.practo.com/kolkata/clinic/modern-physiotherapy-clinic-1-girish-park" target="_blank" rel="noopener">
+              View Practo profile <svg width="15" height="15"><use href="#ic-arrow"/></svg>
+            </a>
+          </div>
+        </div>
+        <aside class="reviews-aside">
+          <p>Good physiotherapy starts with being heard, being examined properly, and understanding what comes next.</p>
+          <div class="who">The care philosophy at Modern Physiotherapy Clinic</div>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= FAQ ================= -->
+  <section class="pad" id="faq" style="padding-top:0;">
+    <div class="container faq-wrap">
+      <div>
+        <div class="section-head">
+          <p class="eyebrow reveal">Frequently asked questions</p>
+          <h2 class="reveal d1">Answers to common queries</h2>
+        </div>
+
+        <div class="faq-list reveal d1">
+          <div class="faq-item open">
+            <button class="faq-q" type="button" aria-expanded="true">Where is Modern Physiotherapy Clinic located?<svg class="pm"><use href="#ic-plus"/></svg></button>
+            <div class="faq-a"><div class="faq-a-inner"><div>
+              The clinic is located at 44A, Vivekananda Road, near Girish Park Metro Station, Girish Park, Kolkata, West Bengal 700006, India. Find it on <a href="https://www.google.com/maps/place/Modern+Physiotherapy+Clinic/@22.5952074,88.3415898,17z/" target="_blank" rel="noopener">Google Maps</a>, or use the directions button in the contact section.
+            </div></div></div>
+          </div>
+
+          <div class="faq-item">
+            <button class="faq-q" type="button" aria-expanded="false">How can I book an appointment?<svg class="pm"><use href="#ic-plus"/></svg></button>
+            <div class="faq-a"><div class="faq-a-inner"><div>
+              Call the clinic on <a href="tel:+919062851505">+91 90628 51505</a>, or send an appointment request using the form on this page. Requests are not confirmed automatically — the clinic will contact you to confirm availability and timing.
+            </div></div></div>
+          </div>
+
+          <div class="faq-item">
+            <button class="faq-q" type="button" aria-expanded="false">Who is the associated physiotherapist?<svg class="pm"><use href="#ic-plus"/></svg></button>
+            <div class="faq-a"><div class="faq-a-inner"><div>
+              Dr. Abhishek Kumar Sharma, Physiotherapist (BPTh/BPT). His publicly listed areas of practice include physiotherapy, cardiovascular and pulmonary physiotherapy, and respiratory physiotherapy. Please contact the clinic for current information about his availability.
+            </div></div></div>
+          </div>
+
+          <div class="faq-item">
+            <button class="faq-q" type="button" aria-expanded="false">What types of physiotherapy services are listed?<svg class="pm"><use href="#ic-plus"/></svg></button>
+            <div class="faq-a"><div class="faq-a-inner"><div>
+              Public listings mention: respiratory physiotherapy, cardiopulmonary rehabilitation, orthopaedic physiotherapy, sports injury rehabilitation, neurological rehabilitation, paediatric physiotherapy, women's health physiotherapy, joint pain management, post-injury rehabilitation and clinical physiotherapy. Availability may change — please <a href="#contact">contact the clinic</a> to confirm before your visit.
+            </div></div></div>
+          </div>
+
+          <div class="faq-item">
+            <button class="faq-q" type="button" aria-expanded="false">What are the clinic's opening hours?<svg class="pm"><use href="#ic-plus"/></svg></button>
+            <div class="faq-a"><div class="faq-a-inner"><div>
+              Publicly listed hours differ slightly: the Google business listing shows approximately 5:30 PM to 8:30 PM, while Practo lists 6:00 PM to 9:00 PM, Monday to Saturday. Because the listings disagree, please call <a href="tel:+919062851505">+91 90628 51505</a> to confirm the current schedule before visiting.
+            </div></div></div>
+          </div>
+
+          <div class="faq-item">
+            <button class="faq-q" type="button" aria-expanded="false">What is the consultation fee?<svg class="pm"><use href="#ic-plus"/></svg></button>
+            <div class="faq-a"><div class="faq-a-inner"><div>
+              A consultation fee of ₹400 is listed on public appointment profiles. This figure is indicative — please confirm the current fee with the clinic when you book.
+            </div></div></div>
+          </div>
+
+          <div class="faq-item">
+            <button class="faq-q" type="button" aria-expanded="false">Should I bring previous medical reports?<svg class="pm"><use href="#ic-plus"/></svg></button>
+            <div class="faq-a"><div class="faq-a-inner"><div>
+              It is generally helpful to bring any relevant prescriptions, discharge summaries, X-rays or MRI reports to your first assessment, so the physiotherapist has a complete picture before planning care. If you are unsure what to bring, mention it when you call.
+            </div></div></div>
+          </div>
+
+          <div class="faq-item">
+            <button class="faq-q" type="button" aria-expanded="false">How can I contact the clinic?<svg class="pm"><use href="#ic-plus"/></svg></button>
+            <div class="faq-a"><div class="faq-a-inner"><div>
+              Call <a href="tel:+919062851505">+91 90628 51505</a>, visit the clinic at 44A, Vivekananda Road, near Girish Park Metro Station, Kolkata 700006, or send an appointment request through this website.
+            </div></div></div>
+          </div>
+        </div>
+      </div>
+
+      <aside class="faq-aside reveal d2">
+        <h3>Still have a question?</h3>
+        <p>The quickest way to get accurate, current information is to speak with the clinic directly — including questions about services, timings and fees.</p>
+        <a class="btn btn-primary" href="tel:+919062851505">
+          <svg width="17" height="17"><use href="#ic-phone"/></svg>
+          Call +91 90628 51505
+        </a>
+        <a class="phone-line" href="#appointment">
+          <svg width="17" height="17"><use href="#ic-calendar"/></svg>
+          Or request an appointment online
+        </a>
+      </aside>
+    </div>
+  </section>
+
+  <!-- ================= CONTACT ================= -->
+  <section class="contact pad" id="contact">
+    <div class="container">
+      <div class="section-head">
+        <p class="eyebrow reveal">Location and contact</p>
+        <h2 class="reveal d1">Visit Modern Physiotherapy Clinic</h2>
+        <p class="reveal d1">A short walk from Girish Park Metro Station, with easy access from across central Kolkata.</p>
+      </div>
+
+      <div class="contact-grid">
+        <div class="contact-details reveal">
+          <div class="contact-block">
+            <div class="ic"><svg width="20" height="20"><use href="#ic-pin"/></svg></div>
+            <div>
+              <h3>Modern Physiotherapy Clinic</h3>
+              <address>
+                44A, Vivekananda Road,<br>
+                Near Girish Park Metro Station,<br>
+                Girish Park, Kolkata,<br>
+                West Bengal 700006, India
+              </address>
+            </div>
+          </div>
+
+          <div class="contact-block">
+            <div class="ic"><svg width="20" height="20"><use href="#ic-phone"/></svg></div>
+            <div>
+              <h3>Phone</h3>
+              <p><a class="num" href="tel:+919062851505">+91 90628 51505</a></p>
+            </div>
+          </div>
+
+          <div class="contact-block">
+            <div class="ic"><svg width="20" height="20"><use href="#ic-clock"/></svg></div>
+            <div style="flex:1">
+              <h3>Opening hours</h3>
+              <table class="hours-table">
+                <tbody>
+                  <tr><th scope="row">Monday – Saturday</th><td class="num">Evening clinic hours</td></tr>
+                  <tr><th scope="row">Sunday</th><td>Closed (per public listings)</td></tr>
+                </tbody>
+              </table>
+              <p class="hours-flag">
+                <svg><use href="#ic-info"/></svg>
+                <span>Public listings differ — Google shows approximately 5:30 PM–8:30 PM, Practo shows 6:00 PM–9:00 PM. Please call to confirm the exact timings before visiting.</span>
+              </p>
+            </div>
+          </div>
+
+          <div class="contact-buttons">
+            <a class="btn btn-primary" href="tel:+919062851505">
+              <svg width="17" height="17"><use href="#ic-phone"/></svg>
+              Call +91 90628 51505
+            </a>
+            <a class="btn btn-outline" href="https://www.google.com/maps/dir/?api=1&destination=22.5952074%2C88.3415898" target="_blank" rel="noopener">
+              <svg width="16" height="16"><use href="#ic-direction"/></svg>
+              Get directions
+            </a>
+            <a class="btn btn-outline" href="#appointment">Request an appointment</a>
+          </div>
+        </div>
+
+        <div class="map-frame reveal d1">
+          <iframe
+            title="Map showing the location of Modern Physiotherapy Clinic at 44A, Vivekananda Road, Girish Park, Kolkata"
+            src="https://www.google.com/maps?q=22.5952074,88.3415898&z=17&output=embed"
+            loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe>
+          <div class="map-badge">
+            <svg><use href="#ic-pin"/></svg>
+            <span class="num">22.5952074, 88.3415898</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= APPOINTMENT ================= -->
+  <section class="pad" id="appointment">
+    <div class="container appt-grid">
+      <div class="appt-copy">
+        <p class="eyebrow reveal">Appointment request</p>
+        <h2 class="reveal d1">Request a time to visit</h2>
+        <p class="reveal d1" style="margin-top:16px;color:var(--muted);max-width:50ch;">Share a few details and the clinic can prepare for your visit. Submitting this form does not confirm an appointment — the clinic will contact you to confirm availability.</p>
+
+        <ul class="assurance">
+          <li class="reveal d1"><svg><use href="#ic-check"/></svg>Your details are used only to respond to this request</li>
+          <li class="reveal d2"><svg><use href="#ic-check"/></svg>No payment is taken online — the consultation fee is settled at the clinic</li>
+          <li class="reveal d2"><svg><use href="#ic-check"/></svg>Calling is the fastest way to book a same-day slot</li>
+        </ul>
+
+        <div class="appt-call reveal d3">
+          <div class="lbl">Prefer to speak with the clinic?</div>
+          <a class="num-link num" href="tel:+919062851505">
+            <svg width="21" height="21"><use href="#ic-phone"/></svg>
+            +91 90628 51505
+          </a>
+        </div>
+      </div>
+
+      <div class="appt-form reveal d1">
+        <form id="apptForm" novalidate>
+          <div class="form-grid">
+            <div class="field">
+              <label for="name">Patient name</label>
+              <input type="text" id="name" name="name" autocomplete="name" required aria-describedby="err-name">
+              <span class="error" id="err-name"></span>
+            </div>
+            <div class="field">
+              <label for="mobile">Mobile number</label>
+              <input type="tel" id="mobile" name="mobile" autocomplete="tel" inputmode="numeric" placeholder="10-digit mobile number" required aria-describedby="err-mobile">
+              <span class="error" id="err-mobile"></span>
+            </div>
+            <div class="field">
+              <label for="email">Email <span class="opt">(optional)</span></label>
+              <input type="email" id="email" name="email" autocomplete="email" aria-describedby="err-email">
+              <span class="error" id="err-email"></span>
+            </div>
+            <div class="field">
+              <label for="date">Preferred date</label>
+              <input type="date" id="date" name="date" required aria-describedby="err-date">
+              <span class="error" id="err-date"></span>
+            </div>
+            <div class="field">
+              <label for="time">Preferred time</label>
+              <select id="time" name="time" required aria-describedby="err-time">
+                <option value="">Select a time</option>
+                <option>Any time during clinic hours</option>
+                <option>Early evening (around 5:30 PM – 6:30 PM)</option>
+                <option>Evening (around 6:30 PM – 7:30 PM)</option>
+                <option>Late evening (around 7:30 PM – 8:30 PM)</option>
+                <option>Other (please mention in the message)</option>
+              </select>
+              <span class="error" id="err-time"></span>
+            </div>
+            <div class="field">
+              <label for="service">Service required</label>
+              <select id="service" name="service" required aria-describedby="err-service">
+                <option value="">Select a service</option>
+                <option>Respiratory Physiotherapy</option>
+                <option>Cardiopulmonary Rehabilitation</option>
+                <option>Orthopaedic Physiotherapy</option>
+                <option>Sports Injury Rehabilitation</option>
+                <option>Neurological Rehabilitation</option>
+                <option>Paediatric Physiotherapy</option>
+                <option>Women's Health Physiotherapy</option>
+                <option>Joint Pain Management</option>
+                <option>Post-Injury Rehabilitation</option>
+                <option>Clinical Physiotherapy</option>
+                <option>General consultation / not sure</option>
+              </select>
+              <span class="error" id="err-service"></span>
+            </div>
+            <div class="field full">
+              <label for="message">Message <span class="opt">(optional)</span></label>
+              <textarea id="message" name="message" rows="4" placeholder="Briefly describe your concern, or any reports you plan to bring"></textarea>
+            </div>
+          </div>
+
+          <div class="form-foot">
+            <button class="btn btn-primary" type="submit">
+              Request an appointment
+              <svg width="17" height="17"><use href="#ic-arrow"/></svg>
+            </button>
+            <p class="disclaimer">This form records your request on this page and does not confirm a booking. The clinic will contact you to confirm availability. For same-day or urgent appointments, please call <a href="tel:+919062851505">+91 90628 51505</a>.</p>
+          </div>
+        </form>
+
+        <div class="appt-success" id="apptSuccess" role="status" aria-live="polite">
+          <div class="ok-icon"><svg width="24" height="24"><use href="#ic-check"/></svg></div>
+          <h3>Your request is ready</h3>
+          <p>This form is not yet connected to the clinic's booking system, so an appointment is <strong>not</strong> confirmed yet. To finalise your booking, call the clinic with these details — they will confirm availability.</p>
+          <div class="summary-box" id="summaryBox"></div>
+          <div class="success-actions">
+            <a class="btn btn-primary" href="tel:+919062851505">
+              <svg width="17" height="17"><use href="#ic-phone"/></svg>
+              Call +91 90628 51505
+            </a>
+            <button class="btn btn-outline" type="button" id="copySummary">
+              <svg width="16" height="16"><use href="#ic-copy"/></svg>
+              Copy request summary
+            </button>
+            <button class="btn btn-outline" type="button" id="editAgain">Edit details</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<!-- ================= FOOTER ================= -->
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <a class="brand" href="#home" aria-label="Modern Physiotherapy Clinic — home">
+          <span class="brand-mark" style="background:var(--bone);color:var(--pine)"><svg width="22" height="22"><use href="#ic-mark"/></svg></span>
+          <span>
+            <span class="brand-name">Modern Physiotherapy Clinic</span>
+            <span class="brand-sub">Girish Park, Kolkata</span>
+          </span>
+        </a>
+        <p>Modern Physiotherapy Clinic — physiotherapy and rehabilitation care in Girish Park, Kolkata, with physiotherapist Dr. Abhishek Kumar Sharma (BPTh/BPT).</p>
+      </div>
+
+      <div class="footer-col">
+        <h4>Explore</h4>
+        <ul>
+          <li><a href="#home">Home</a></li>
+          <li><a href="#about">About the clinic</a></li>
+          <li><a href="#services">Services</a></li>
+          <li><a href="#physiotherapist">Our physiotherapist</a></li>
+          <li><a href="#gallery">Gallery</a></li>
+          <li><a href="#faq">FAQs</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4>Services</h4>
+        <ul>
+          <li><a href="#services">Respiratory physiotherapy</a></li>
+          <li><a href="#services">Cardiopulmonary rehabilitation</a></li>
+          <li><a href="#services">Orthopaedic physiotherapy</a></li>
+          <li><a href="#services">Sports injury rehabilitation</a></li>
+          <li><a href="#services">Neurological rehabilitation</a></li>
+          <li><a href="#services">Joint pain management</a></li>
+          <li><a href="#services">All services</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4>Visit us</h4>
+        <address>
+          44A, Vivekananda Road,<br>
+          Near Girish Park Metro Station,<br>
+          Girish Park, Kolkata,<br>
+          West Bengal 700006, India
+        </address>
+        <a class="phone-link num" href="tel:+919062851505">
+          <svg width="17" height="17"><use href="#ic-phone"/></svg>
+          +91 90628 51505
+        </a>
+        <ul style="margin-top:14px;">
+          <li><a href="https://www.google.com/maps/place/Modern+Physiotherapy+Clinic/@22.5952074,88.3415898,17z/" target="_blank" rel="noopener">Google Maps listing</a></li>
+          <li><a href="https://www.google.com/maps/dir/?api=1&destination=22.5952074%2C88.3415898" target="_blank" rel="noopener">Get directions</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <p>© <span id="year">2026</span> Modern Physiotherapy Clinic. All rights reserved.</p>
+      <p>
+        Photography: Pexels free licence — representative imagery, not photographs of this clinic.
+        Design approach informed by <a href="https://github.com/heydamir/unslop" target="_blank" rel="noopener">unslop</a> by Damir Sokolovsky (CC BY 4.0).
+        Business details sourced from public listings and subject to owner confirmation.
+      </p>
+    </div>
+  </div>
+</footer>
+
+<a class="floating-call" href="tel:+919062851505" aria-label="Call Modern Physiotherapy Clinic">
+  <svg width="22" height="22"><use href="#ic-phone"/></svg>
+</a>
+
+<!-- Lightbox -->
+<div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Gallery image viewer" hidden>
+  <div class="lightbox-panel">
+    <button class="lightbox-close" id="lbClose" type="button" aria-label="Close viewer"><svg width="18" height="18"><use href="#ic-close"/></svg></button>
+    <button class="lightbox-nav prev" id="lbPrev" type="button" aria-label="Previous image"><svg width="18" height="18"><use href="#ic-chevron-l"/></svg></button>
+    <button class="lightbox-nav next" id="lbNext" type="button" aria-label="Next image"><svg width="18" height="18"><use href="#ic-chevron-r"/></svg></button>
+    <div class="lightbox-media" id="lbMedia"></div>
+    <div class="lightbox-caption">
+      <p id="lbCaption"></p>
+      <a class="btn btn-outline btn-sm" href="https://www.google.com/maps/place/Modern+Physiotherapy+Clinic/@22.5952074,88.3415898,17z/" target="_blank" rel="noopener">Clinic photos on Google Maps</a>
+    </div>
+  </div>
+</div>
+
+<script>
+(function () {
+  'use strict';
+
+  document.getElementById('year').textContent = new Date().getFullYear();
+
+  /* never show broken images */
+  document.querySelectorAll('img').forEach(function (img) {
+    img.addEventListener('error', function () {
+      var wrap = img.closest('.media, .hero-figure, .about-figure, .practitioner-figure, .gallery-item, .lightbox-media');
+      if (wrap) wrap.classList.add('img-fallback');
+    });
+  });
+
+  /* sticky header state */
+  var header = document.querySelector('.site-header');
+  var onScroll = function () { header.classList.toggle('scrolled', window.scrollY > 8); };
+  window.addEventListener('scroll', onScroll, { passive: true });
+  onScroll();
+
+  /* mobile menu */
+  var menuBtn = document.getElementById('menuBtn');
+  function closeMenu() {
+    document.body.classList.remove('menu-open');
+    menuBtn.setAttribute('aria-expanded', 'false');
+    menuBtn.setAttribute('aria-label', 'Open menu');
+  }
+  menuBtn.addEventListener('click', function () {
+    var open = document.body.classList.toggle('menu-open');
+    menuBtn.setAttribute('aria-expanded', String(open));
+    menuBtn.setAttribute('aria-label', open ? 'Close menu' : 'Open menu');
+  });
+  document.querySelectorAll('#mobileMenu a').forEach(function (a) { a.addEventListener('click', closeMenu); });
+  document.addEventListener('keydown', function (e) { if (e.key === 'Escape') closeMenu(); });
+
+  /* reveal on scroll */
+  var reduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var revealEls = Array.prototype.slice.call(document.querySelectorAll('.reveal'));
+  if (reduced || !('IntersectionObserver' in window)) {
+    revealEls.forEach(function (el) { el.classList.add('in'); });
+  } else {
+    var ro = new IntersectionObserver(function (entries) {
+      entries.forEach(function (entry) {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('in');
+          ro.unobserve(entry.target);
+        }
+      });
+    }, { threshold: 0.12, rootMargin: '0px 0px -8% 0px' });
+    revealEls.forEach(function (el) { ro.observe(el); });
+  }
+
+  /* active nav link */
+  var navLinks = Array.prototype.slice.call(document.querySelectorAll('[data-nav]'));
+  if ('IntersectionObserver' in window) {
+    var navObserver = new IntersectionObserver(function (entries) {
+      entries.forEach(function (entry) {
+        if (entry.isIntersecting) {
+          navLinks.forEach(function (a) {
+            a.classList.toggle('active', a.getAttribute('href') === '#' + entry.target.id);
+          });
+        }
+      });
+    }, { rootMargin: '-45% 0px -50% 0px', threshold: 0 });
+    navLinks.forEach(function (a) {
+      var sec = document.getElementById(a.getAttribute('href').slice(1));
+      if (sec) navObserver.observe(sec);
+    });
+  }
+
+  /* service details toggle */
+  document.querySelectorAll('[data-toggle-more]').forEach(function (btn) {
+    btn.addEventListener('click', function () {
+      var item = btn.closest('.service-item, .service-feature');
+      var open = item.classList.toggle('open');
+      btn.setAttribute('aria-expanded', String(open));
+      btn.childNodes[0].nodeValue = open ? 'Hide ' : 'Details ';
+    });
+  });
+
+  /* ask about a service -> prefill form */
+  var serviceSelect = document.getElementById('service');
+  document.querySelectorAll('[data-ask]').forEach(function (btn) {
+    btn.addEventListener('click', function () {
+      var value = btn.getAttribute('data-ask');
+      Array.prototype.forEach.call(serviceSelect.options, function (opt) {
+        if (opt.text === value) serviceSelect.value = opt.text;
+      });
+      var target = document.getElementById('appointment');
+      if (target) target.scrollIntoView({ behavior: reduced ? 'auto' : 'smooth', block: 'start' });
+      window.setTimeout(function () {
+        var nameInput = document.getElementById('name');
+        if (nameInput) nameInput.focus({ preventScroll: true });
+      }, reduced ? 0 : 650);
+    });
+  });
+
+  /* FAQ accordion */
+  document.querySelectorAll('.faq-q').forEach(function (btn) {
+    btn.addEventListener('click', function () {
+      var item = btn.closest('.faq-item');
+      var isOpen = item.classList.contains('open');
+      document.querySelectorAll('.faq-item.open').forEach(function (other) {
+        if (other !== item) {
+          other.classList.remove('open');
+          other.querySelector('.faq-q').setAttribute('aria-expanded', 'false');
+        }
+      });
+      item.classList.toggle('open', !isOpen);
+      btn.setAttribute('aria-expanded', String(!isOpen));
+    });
+  });
+
+  /* gallery lightbox */
+  var lightbox = document.getElementById('lightbox');
+  var lbMedia = document.getElementById('lbMedia');
+  var lbCaption = document.getElementById('lbCaption');
+  var galleryItems = Array.prototype.slice.call(document.querySelectorAll('.gallery-item'));
+  var lbIndex = 0;
+  var lastFocused = null;
+
+  function renderLightbox(i) {
+    lbIndex = (i + galleryItems.length) % galleryItems.length;
+    var item = galleryItems[lbIndex];
+    var img = item.querySelector('img');
+    var full = item.getAttribute('data-full') || img.getAttribute('src');
+    lbMedia.innerHTML = '<img src="' + full + '" alt="' + img.getAttribute('alt') + '">';
+    lbCaption.textContent = item.getAttribute('data-caption') || '';
+  }
+  function openLightbox(i) {
+    lastFocused = document.activeElement;
+    renderLightbox(i);
+    lightbox.hidden = false;
+    requestAnimationFrame(function () { lightbox.classList.add('open'); });
+    document.body.style.overflow = 'hidden';
+    document.getElementById('lbClose').focus();
+  }
+  function closeLightbox() {
+    lightbox.classList.remove('open');
+    document.body.style.overflow = '';
+    window.setTimeout(function () { lightbox.hidden = true; lbMedia.innerHTML = ''; }, 280);
+    if (lastFocused) lastFocused.focus();
+  }
+
+  galleryItems.forEach(function (item, i) {
+    item.addEventListener('click', function () { openLightbox(i); });
+  });
+  document.getElementById('lbClose').addEventListener('click', closeLightbox);
+  document.getElementById('lbPrev').addEventListener('click', function () { renderLightbox(lbIndex - 1); });
+  document.getElementById('lbNext').addEventListener('click', function () { renderLightbox(lbIndex + 1); });
+  lightbox.addEventListener('click', function (e) { if (e.target === lightbox) closeLightbox(); });
+  document.addEventListener('keydown', function (e) {
+    if (lightbox.hidden) return;
+    if (e.key === 'Escape') closeLightbox();
+    if (e.key === 'ArrowLeft') renderLightbox(lbIndex - 1);
+    if (e.key === 'ArrowRight') renderLightbox(lbIndex + 1);
+  });
+
+  /* appointment form */
+  var form = document.getElementById('apptForm');
+  var success = document.getElementById('apptSuccess');
+  var summaryBox = document.getElementById('summaryBox');
+  var dateInput = document.getElementById('date');
+  var today = new Date();
+  var isoToday = today.getFullYear() + '-' +
+    String(today.getMonth() + 1).padStart(2, '0') + '-' +
+    String(today.getDate()).padStart(2, '0');
+  dateInput.setAttribute('min', isoToday);
+
+  function setError(fieldId, message) {
+    var input = document.getElementById(fieldId);
+    var field = input.closest('.field');
+    var err = document.getElementById('err-' + fieldId);
+    if (message) {
+      field.classList.add('invalid');
+      input.setAttribute('aria-invalid', 'true');
+      err.textContent = message;
+    } else {
+      field.classList.remove('invalid');
+      input.removeAttribute('aria-invalid');
+      err.textContent = '';
+    }
+  }
+
+  function validate() {
+    var ok = true;
+    if (document.getElementById('name').value.trim().length < 2) {
+      setError('name', "Please enter the patient's name."); ok = false;
+    } else setError('name', '');
+
+    var raw = document.getElementById('mobile').value.replace(/[\s\-()+]/g, '');
+    var mobile = (raw.length === 12 && raw.indexOf('91') === 0) ? raw.slice(2) : raw;
+    if (!/^[6-9][0-9]{9}$/.test(mobile)) {
+      setError('mobile', 'Please enter a valid 10-digit Indian mobile number.'); ok = false;
+    } else setError('mobile', '');
+
+    var email = document.getElementById('email').value.trim();
+    if (email && !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) {
+      setError('email', 'Please enter a valid email address, or leave it blank.'); ok = false;
+    } else setError('email', '');
+
+    if (!dateInput.value) { setError('date', 'Please choose a preferred date.'); ok = false; }
+    else if (dateInput.value < isoToday) { setError('date', 'Please choose today or a future date.'); ok = false; }
+    else setError('date', '');
+
+    if (!document.getElementById('time').value) { setError('time', 'Please select a preferred time.'); ok = false; }
+    else setError('time', '');
+
+    if (!document.getElementById('service').value) { setError('service', 'Please select a service.'); ok = false; }
+    else setError('service', '');
+
+    return ok;
+  }
+
+  ['name', 'mobile', 'email', 'date', 'time', 'service'].forEach(function (id) {
+    var el = document.getElementById(id);
+    el.addEventListener('input', function () { setError(id, ''); });
+    el.addEventListener('change', function () { setError(id, ''); });
+  });
+
+  form.addEventListener('submit', function (e) {
+    e.preventDefault();
+    if (!validate()) {
+      var first = form.querySelector('.field.invalid input, .field.invalid select');
+      if (first) first.focus();
+      return;
+    }
+    var summary =
+      'Appointment request — Modern Physiotherapy Clinic\n' +
+      'Name: ' + document.getElementById('name').value.trim() + '\n' +
+      'Mobile: ' + document.getElementById('mobile').value.trim() + '\n' +
+      'Email: ' + (document.getElementById('email').value.trim() || '—') + '\n' +
+      'Preferred date: ' + dateInput.value + '\n' +
+      'Preferred time: ' + document.getElementById('time').value + '\n' +
+      'Service: ' + document.getElementById('service').value + '\n' +
+      'Message: ' + (document.getElementById('message').value.trim() || '—');
+    summaryBox.textContent = summary;
+    form.style.display = 'none';
+    success.classList.add('show');
+    success.scrollIntoView({ behavior: reduced ? 'auto' : 'smooth', block: 'center' });
+  });
+
+  document.getElementById('editAgain').addEventListener('click', function () {
+    success.classList.remove('show');
+    form.style.display = '';
+    form.scrollIntoView({ behavior: reduced ? 'auto' : 'smooth', block: 'center' });
+  });
+
+  document.getElementById('copySummary').addEventListener('click', function () {
+    var btn = this;
+    var text = summaryBox.textContent;
+    var done = function () {
+      btn.lastChild.nodeValue = ' Summary copied';
+      window.setTimeout(function () { btn.lastChild.nodeValue = ' Copy request summary'; }, 2200);
+    };
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      navigator.clipboard.writeText(text).then(done).catch(function () { window.prompt('Copy the summary below:', text); });
+    } else {
+      window.prompt('Copy the summary below:', text);
+    }
+  });
+
+})();
+</script>
+
+<!--
+  ============================================================
+  SERVER FILES — deploy alongside index.html
+  ============================================================
+
+  robots.txt
+  --------------------
+  User-agent: *
+  Allow: /
+
+  Sitemap: https://www.your-domain.com/sitemap.xml
+
+  sitemap.xml
+  --------------------
+  <?xml version="1.0" encoding="UTF-8"?>
+  <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+    <url>
+      <loc>https://www.your-domain.com/</loc>
+      <lastmod>YYYY-MM-DD</lastmod>
+      <changefreq>monthly</changefreq>
+      <priority>1.0</priority>
+    </url>
+  </urlset>
+
+  ============================================================
+-->
+</body>
+</html>
